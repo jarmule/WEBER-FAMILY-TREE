@@ -7,3 +7,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Otec: Jaroslav Pecháček, * 1951 Loukov (okres Holešov).
 - Matka: Hana Pecháčková (příjmení po sňatku), * 1955 Přerov.
 - Matka za svobodna: Weberová.
+- Oba rodiče žijí (prosinec 2026).

@@ -20,8 +20,8 @@
 
 P = {
     1: dict(n="Jaroslav Pecháček", y="* 1980", st="fam", sex="M", f=[], note="Žijící – údaje jen základní."),
-    2: dict(n="Jaroslav Pecháček", y="* 1951", st="fam", f=[], note="Od syna: narozen 1951 v Loukově (okres Holešov). Zda žije – doplnit."),
-    3: dict(n="Hana Weberová", y="* 1955", st="fam", f=[], note="Od syna: narozena 1955 v Přerově, rozená Weberová, provdaná Pecháčková. Zda žije – doplnit."),
+    2: dict(n="Jaroslav Pecháček", y="* 1951", st="fam", f=[], note="Žijící – údaje jen základní. (Místo narození v udaje_od_rodiny.md.)"),
+    3: dict(n="Hana Weberová", y="* 1955", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Pecháčková. (Místo narození v udaje_od_rodiny.md.)"),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:

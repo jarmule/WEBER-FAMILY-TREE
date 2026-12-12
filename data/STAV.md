@@ -34,5 +34,5 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fáze 1: uživatel chce zatím jen linii Weberů. Z rodného listu Oldřicha (1928) a vojenské knížky Romana Webera (* 1863 Vigo, Tyrolsko; v Loukově od r. 1896 nejpozději) máme Webery po pradědu Romana. Další krok v matrikách: sňatek Romana Webera a Kristiny Jančíkové (Loukov, asi 1896–1900) a křest Aloise 9. 9. 1900 (Loukov). Archiv nejspíš ZA Opava – jen prohlížeč; uživatel ještě nevybral cestu (snímky obrazovky / Claude Code na jeho počítači / FamilySearch).
+- Fáze 1: uživatel chce zatím jen linii Weberů. Z rodného listu Oldřicha (1928) a vojenské knížky Romana Webera (* 1863 Vigo, Tyrolsko; v Loukově od r. 1896 nejpozději) máme Webery po pradědu Romana. Další krok v matrikách: sňatek Romana Webera a Kristiny Jančíkové (Loukov, asi 1896–1900) a křest Aloise 9. 9. 1900 (Loukov). Archiv nejspíš ZA Opava – jen prohlížeč; zvolena cesta: uživatel sám otevírá digi.archives.cz a posílá snímky obrazovky, Claude čte a zapisuje (z cloudu archiv nedostupný). Další rodinné dokumenty uživatel nemá.
 - Mapa: Loukov (okres Kroměříž) zatím bez souřadnic – OpenStreetMap je v tomto cloudovém prostředí zablokovaný; doplnit `mista.py pridej "Loukov" --souradnice …`.

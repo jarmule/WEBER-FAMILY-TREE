@@ -20,6 +20,7 @@
 
 P = {
     1: dict(n="Jaroslav Pecháček", y="* 1980", st="fam", sex="M", f=[], note="Žijící – údaje jen základní."),
+    2: dict(n="Jaroslav Pecháček", y="* 1951", st="fam", f=[], note="Od syna: narozen 1951 v Loukově (okres Holešov). Zda žije – doplnit."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:

@@ -4,3 +4,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 
 ## Jaroslav Pecháček (výchozí osoba), 12. 12. 2026
 - Sám o sobě: Jaroslav Pecháček, * 1980.
+- Otec: Jaroslav Pecháček, * 1951 Loukov (okres Holešov).

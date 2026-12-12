@@ -8,3 +8,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Matka: Hana Pecháčková (příjmení po sňatku), * 1955 Přerov.
 - Matka za svobodna: Weberová.
 - Oba rodiče žijí (prosinec 2026).
+- Dědeček z matčiny strany: Oldřich Weber, * 18. 7. 1928, † 8. 7. 2014.

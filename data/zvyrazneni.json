@@ -166,5 +166,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "vigo_krest_roman_weber_1863_fs": {
+  "boxes": [
+   [
+    0.02,
+    0.4,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

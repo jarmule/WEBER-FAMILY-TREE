@@ -26,5 +26,12 @@
   "svazek": "Rejstřík narozených v Trentinu 1815–1923 (sestavený z farních matrik)",
   "popis": "databáze, přístup po registraci",
   "url": "https://secure.natitrentino.mondotrentino.net"
+ },
+ "familysearch_trento": {
+  "archiv": "Arcidiocesi di Trento (snímky FamilySearch)",
+  "portal": "FamilySearch",
+  "svazek": "Italy, Trento, Diocesi di Trento, Catholic Church Records, 1548–1937 (rejstřík zápisů z farních matrik)",
+  "popis": "databáze, přístup po bezplatné registraci; snímky jen zčásti",
+  "url": "https://www.familysearch.org/search/collection/1430983"
  }
 }

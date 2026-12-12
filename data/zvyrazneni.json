@@ -82,5 +82,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "loukov_krest_vladimir_weber_1908": {
+  "boxes": [
+   [
+    0.003,
+    0.03,
+    0.997,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

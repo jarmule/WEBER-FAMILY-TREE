@@ -51,13 +51,14 @@ SIDE = [
     dict(k=12, n="Arnošt Vincenc Weber (1904–1920)", t="Mladší bratr Aloise, narozen 13. 9. 1904 v Loukově čp. 23, zemřel 25. 6. 1920 v necelých šestnácti letech. Druhé jméno Vincenc dostal po kmotrovi, domkaři Vincenci Buďaříkovi (?).", r=["loukov_krest_arnost_weber_1904"]),
     dict(k=12, n="Adéla Weberová (1906)", t="Mladší sestra Aloise, dvojče Kristiny, narozena 30. 9. 1906 v Loukově čp. 23, zemřela asi 3. 11. 1906, v pěti týdnech. Jméno dostala po kmotře Adéle Bělíkové (?), manželce loukovského obchodníka.", r=["loukov_krest_adela_weber_1906"]),
     dict(k=12, n="Kristina Weberová (* 1906)", t="Mladší sestra Aloise, dvojče Adély, narozena 30. 9. 1906 v Loukově čp. 23, pojmenovaná po mamince. Biřmována 18. 5. 1921.", r=["loukov_krest_kristina_weber_1906"]),
+    dict(k=12, n="Vladimír Roman Weber (* 1908)", t="Nejmladší známý bratr Aloise, narozen 10. 8. 1908 v Loukově čp. 23. Oženil se 15. 5. (?) 1937 v Bystřici pod Hostýnem s Jaroslavou (?) Kotasovou.", r=["loukov_krest_vladimir_weber_1908"]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte
 # „Vyřešeno: …“ (na webu se skryje), „Hypotéza: …“ nebo „Otevřené: …“. Jde na web – nic citlivého.
 # ("Kdy se narodil Jan Novák?", "Otevřené: rodina říká 1850, v Holicích 1848–1852 nenalezen.")
 ISSUES = [
-    ("Jak se jmenovala matka Romana Webera – Voršila, nebo Františka?", "Hypotéza: Voršila (italsky Orsola) roz. Marinelli – tak ve sňatku 1891 a v křtech Františka 1896, Josefa 1898 a Aloise 1900; v křtech Arnošta 1904 a dvojčat 1906 „Františka z rodu Františka Marinelliho“ (u Adély nejdřív omylem „Apollonie z rodu Valentina Olivy“), asi záměna se jménem jejího otce – od roku 1904 to farář opisoval. Rozhodne matrika ve Vigu."),
+    ("Jak se jmenovala matka Romana Webera – Voršila, nebo Františka?", "Hypotéza: Voršila (italsky Orsola) roz. Marinelli – tak ve sňatku 1891 a v křtech Františka 1896, Josefa 1898 a Aloise 1900; v křtech Arnošta 1904 a dvojčat 1906 „Františka z rodu Františka Marinelliho“ (u Adély nejdřív omylem „Apollonie z rodu Valentina Olivy“) a u Vladimíra 1908 „Apolonie Františka“ – od roku 1904 tedy zmatek, asi záměna se jménem jejího otce a s jinou trentinskou rodinou. Rozhodne matrika ve Vigu."),
     ("Ve kterém Vigu se narodil Roman (Dionigio Romano) Weber, * 1863?", "Hypotéza: křest syna Aloise (Loukov 1900) uvádí Romanův původ „Vigo d'Anaunia v Tirolsku“ – Anaunia je latinský název údolí Val di Non, takže jde nejspíš o dnešní Vigo di Ton u Mezzolombarda. Potvrdí to křest Romana (23. 10. 1863) ve farnosti Vigo. Dříve: vojenská knížka uvádí Vigo, okres Trento, Tyrolsko. Jaroslav nejdřív odhadl Vigo di Fassa u Moena (podle dnešní provincie Trento, ne z rodinného vyprávění); to ale za monarchie patřilo nejspíš k okresu Cavalese, ne Trento – možnost zůstává, ale méně pravděpodobná. V okrese Trento leží např. Vigo di Ton (u Mezzolombarda, odkud je asi razítko domobrany), Vigo Meano nebo Vigo Cavedine. Rozhodne svatební zápis s Kristinou Jančíkovou (Loukov) nebo kmenový list č. 372."),
 ]
 

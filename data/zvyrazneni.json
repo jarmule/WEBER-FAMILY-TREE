@@ -130,5 +130,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "vigo_index_roman_weber_1863": {
+  "boxes": [
+   [
+    0.01,
+    0.05,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

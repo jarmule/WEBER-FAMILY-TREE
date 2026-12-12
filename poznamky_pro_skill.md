@@ -8,3 +8,5 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 
 - Cloudové sezení (claude.ai, bez prohlížeče): obrázky, které uživatel pošle do chatu během běžícího kroku (jako „zprávu během práce“), se neuloží jako soubor do složky images – Claude je vidí, ale nemůže z nich udělat výřez (`vyrez.py`). Obrázky poslané jako samostatná zpráva se uloží. Obchvat: požádat uživatele, ať posílá snímky až po dokončení odpovědi, nebo zápis zapsat bez výřezu a výřez doplnit později.
 - Archivy (MZA, ZA Opava) i OpenStreetMap jsou v cloudovém prostředí claude.ai zablokované síťovou politikou; fungovala cesta „uživatel posílá snímky obrazovky z Acta Publica, Claude čte“. Souřadnice míst pak jen ručně (`mista.py --souradnice`).
+
+- kontrola.py: falešné upozornění „doplněk za místem bez čárky“ u víceslovných zahraničních obcí s malou předložkou („Vigo di Ton“, „San … del …“) – „di“ chápe jako doplněk. Pomohlo by brát v úvahu názvy z mista.json nebo i italské/německé předložky (di, del, della, am, an der, bei).

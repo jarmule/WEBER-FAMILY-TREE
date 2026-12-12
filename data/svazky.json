@@ -19,5 +19,12 @@
   "svazek": "Loukov, kniha 8116 – narození 1880–1895 (farní kniha sv. V), s rejstříkem",
   "popis": "5 obcí farnosti Loukov, 294 snímků",
   "url": "https://www.mza.cz/actapublica/"
+ },
+ "natitrentino": {
+  "archiv": "Provincia autonoma di Trento a Arcidiocesi di Trento",
+  "portal": "Nati in Trentino 1815–1923 (secure.natitrentino.mondotrentino.net)",
+  "svazek": "Rejstřík narozených v Trentinu 1815–1923 (sestavený z farních matrik)",
+  "popis": "databáze, přístup po registraci",
+  "url": "https://secure.natitrentino.mondotrentino.net"
  }
 }

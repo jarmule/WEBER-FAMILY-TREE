@@ -2,7 +2,10 @@
  "nazev": "",
  "popis": "",
  "zapati": "Dohledáno v digitalizovaných matrikách státních oblastních archivů",
- "kontakt": {"jmeno": "", "email": ""},
+ "kontakt": {
+  "jmeno": "",
+  "email": ""
+ },
  "prihlaseni": {
   "uvod": "Tenhle web je jen pro rodinu a příbuzné.",
   "otazka": "",
@@ -14,6 +17,10 @@
   "foto": "",
   "foto_popis": ""
  },
- "pribeh": {"menu": "", "rod": 8, "tlacitko": ""},
+ "pribeh": {
+  "menu": "Příběh Weberů",
+  "rod": 12,
+  "tlacitko": "Přečíst příběh Weberů"
+ },
  "zajimavosti_na_uvodu": []
 }

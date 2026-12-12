@@ -46,7 +46,7 @@ SIDE = [
 # „Vyřešeno: …“ (na webu se skryje), „Hypotéza: …“ nebo „Otevřené: …“. Jde na web – nic citlivého.
 # ("Kdy se narodil Jan Novák?", "Otevřené: rodina říká 1850, v Holicích 1848–1852 nenalezen.")
 ISSUES = [
-    ("Ve kterém Vigu se narodil Roman (Dionigio Romano) Weber, * 1863?", "Otevřené: vojenská knížka uvádí Vigo, okres Trento, Tyrolsko. Rodina (Jaroslav) myslí Vigo di Fassa u Moena; to ale patřilo k okresu Cavalese, ne Trento. V okrese Trento leží např. Vigo di Ton (u Mezzolombarda, odkud je asi razítko domobrany), Vigo Meano nebo Vigo Cavedine. Rozhodne svatební zápis s Kristinou Jančíkovou (Loukov) nebo kmenový list č. 372."),
+    ("Ve kterém Vigu se narodil Roman (Dionigio Romano) Weber, * 1863?", "Otevřené: vojenská knížka uvádí Vigo, okres Trento, Tyrolsko. Jaroslav nejdřív odhadl Vigo di Fassa u Moena (podle dnešní provincie Trento, ne z rodinného vyprávění); to ale za monarchie patřilo nejspíš k okresu Cavalese, ne Trento – možnost zůstává, ale méně pravděpodobná. V okrese Trento leží např. Vigo di Ton (u Mezzolombarda, odkud je asi razítko domobrany), Vigo Meano nebo Vigo Cavedine. Rozhodne svatební zápis s Kristinou Jančíkovou (Loukov) nebo kmenový list č. 372."),
 ]
 
 # Hypotézy o původu rodu nad rámec doložené linie (zobrazí se na stránce rodu):

@@ -10,3 +10,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Oba rodiče žijí (prosinec 2026).
 - Dědeček z matčiny strany: Oldřich Weber, * 18. 7. 1928, † 8. 7. 2014.
 - Babička z matčiny strany: Bedřiška Weberová, rozená Ručková, * 28. 4. 1931, † 8. 6. 1996.
+- Dědeček Oldřich Weber i babička Bedřiška Ručková se oba narodili v Loukově (okres Holešov) – stejně jako otec Jaroslav Pecháček.

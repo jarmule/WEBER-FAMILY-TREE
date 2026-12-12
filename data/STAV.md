@@ -34,4 +34,5 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- Fáze 1: rozhovor s rodinou – zjišťujeme rodiče a prarodiče.
+- Fáze 1: rozhovor s rodinou – rodiče a prarodiče Weberovi zapsáni; uživatel má údaje o dalších předcích, čekám na ně.
+- Mapa: Loukov (okres Kroměříž) zatím bez souřadnic – OpenStreetMap je v tomto cloudovém prostředí zablokovaný; doplnit `mista.py pridej "Loukov" --souradnice …`.

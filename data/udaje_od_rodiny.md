@@ -12,3 +12,4 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Babička z matčiny strany: Bedřiška Weberová, rozená Ručková, * 28. 4. 1931, † 8. 6. 1996.
 - Dědeček Oldřich Weber i babička Bedřiška Ručková se oba narodili v Loukově (okres Holešov) – stejně jako otec Jaroslav Pecháček.
 - Otec Oldřicha Webera: Alois Weber, * 9. 9. 1900, † 1982.
+- Matka Oldřicha Webera: Anděla (rodné příjmení zatím neznámé), * 1905, † 1976.

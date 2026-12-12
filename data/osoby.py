@@ -25,6 +25,7 @@ P = {
     6: dict(n="Oldřich Weber", y="1928–2014", st="fam", f=["* 18. 7. 1928 Loukov", "† 8. 7. 2014"], note="Údaje od vnuka Jaroslava. Loukov = Loukov u Bystřice pod Hostýnem (dříve okres Holešov). Místo úmrtí – doplnit."),
     7: dict(n="Bedřiška Ručková", y="1931–1996", st="fam", f=["* 28. 4. 1931 Loukov", "† 8. 6. 1996"], note="Údaje od vnuka Jaroslava. Provdaná Weberová. Loukov = Loukov u Bystřice pod Hostýnem (dříve okres Holešov). Místo úmrtí – doplnit."),
     12: dict(n="Alois Weber", y="1900–1982", st="fam", f=["* 9. 9. 1900", "† 1982"], note="Údaje od pravnuka Jaroslava. Místo narození a úmrtí – doplnit."),
+    13: dict(n="Anděla (rodné příjmení neznámé)", y="1905–1976", st="fam", f=["* 1905", "† 1976"], note="Údaje od pravnuka Jaroslava. Provdaná Weberová. Rodné příjmení a místa – doplnit."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:

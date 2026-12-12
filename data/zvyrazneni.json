@@ -94,5 +94,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "loukov_krest_marie_weber_1890": {
+  "boxes": [
+   [
+    0.003,
+    0.03,
+    0.997,
+    0.82
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -46,6 +46,7 @@ LINES = {
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
 # dict(k=16, n="Josef Novák (1865–1920)", t="Bratr Jana. Kovář v …", r=["klic_zapisu"])
 SIDE = [
+    dict(k=12, n="František Weber (* 1896)", t="Starší bratr Aloise, narozen 29. 10. 1896 v Loukově čp. 77. Oženil se 24. 5. 1919 v Rohrbachu na Slovensku (dnes asi Rohožník) s Marií Chamrazovou (?).", r=["loukov_krest_frantisek_weber_1896"]),
 ]
 
 # Rozpory a otevřené otázky (na web do „Co hledáme“) jako dvojice (otázka, odpověď). Odpověď začněte

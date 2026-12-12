@@ -5,3 +5,6 @@ Jen technické věci, žádné údaje o rodině. Nic se neposílá automaticky �
 a vy je zkopírujete do e-mailu na sarsonj@gmail.com. Klidně připište i vlastní zkušenosti – užitečné změny autor rád
 zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 
+
+- Cloudové sezení (claude.ai, bez prohlížeče): obrázky, které uživatel pošle do chatu během běžícího kroku (jako „zprávu během práce“), se neuloží jako soubor do složky images – Claude je vidí, ale nemůže z nich udělat výřez (`vyrez.py`). Obrázky poslané jako samostatná zpráva se uloží. Obchvat: požádat uživatele, ať posílá snímky až po dokončení odpovědi, nebo zápis zapsat bez výřezu a výřez doplnit později.
+- Archivy (MZA, ZA Opava) i OpenStreetMap jsou v cloudovém prostředí claude.ai zablokované síťovou politikou; fungovala cesta „uživatel posílá snímky obrazovky z Acta Publica, Claude čte“. Souřadnice míst pak jen ručně (`mista.py --souradnice`).

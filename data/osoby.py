@@ -47,6 +47,7 @@ LINES = {
 # dict(k=16, n="Josef Novák (1865–1920)", t="Bratr Jana. Kovář v …", r=["klic_zapisu"])
 SIDE = [
     dict(k=12, n="Marie Weberová (* 1890)", t="Nejstarší sestra Aloise, narozena 24. 9. 1890 v Loukově čp. 25 (v domě dědečka Jančíka), rok před svatbou rodičů; sňatkem 10. 11. 1891 byla uzákoněna (legitimována) a otec Roman Weber dopsán do matriky.", r=["loukov_krest_marie_weber_1890"]),
+    dict(k=12, n="Františka Weberová (* 1892)", t="Starší sestra Aloise, narozena na Boží hod vánoční 25. 12. 1892 v Loukově čp. 25. Vdala se 9. 8. (?) 1921 za Františka Pavelu (?).", r=["loukov_krest_frantiska_weber_1892"]),
     dict(k=12, n="František Weber (* 1896)", t="Starší bratr Aloise, narozen 29. 10. 1896 v Loukově čp. 77. Oženil se 24. 5. 1919 v Rohrbachu na Slovensku (dnes asi Rohožník) s Marií Chamrazovou (?).", r=["loukov_krest_frantisek_weber_1896"]),
     dict(k=12, n="Josef Weber (1898–1951)", t="Starší bratr Aloise, narozen 25. 8. 1898 v Loukově čp. 47. Oženil se 2. 6. (?) 1924 v Loukově s Magdalenou Chamrazovou (?), zemřel 9. 2. 1951 v Gottwaldově (Zlín). Kmotry mu byli Josef a Marie Podmolovi z Loukova – asi příbuzní babičky Veroniky.", r=["loukov_krest_josef_weber_1898"]),
     dict(k=12, n="Arnošt Vincenc Weber (1904–1920)", t="Mladší bratr Aloise, narozen 13. 9. 1904 v Loukově čp. 23, zemřel 25. 6. 1920 v necelých šestnácti letech. Druhé jméno Vincenc dostal po kmotrovi, domkaři Vincenci Buďaříkovi (?).", r=["loukov_krest_arnost_weber_1904"]),

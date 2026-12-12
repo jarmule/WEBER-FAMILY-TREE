@@ -142,5 +142,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "vigo_index_ursula_marinelli_1835": {
+  "boxes": [
+   [
+    0.01,
+    0.845,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

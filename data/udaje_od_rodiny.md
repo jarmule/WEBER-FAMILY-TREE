@@ -14,3 +14,10 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - Otec Oldřicha Webera: Alois Weber, * 9. 9. 1900, † 1982.
 - Matka Oldřicha Webera: Anděla (rodné příjmení zatím neznámé), * 1905, † 1976.
 - Alois i Anděla Weberovi: „všechno Loukov“ (zapsáno jako místo narození; zda i úmrtí – upřesnit).
+
+## Rodný list Oldřicha Webera (dokumenty/rodny_list_oldrich_weber_1928.jpg), poslal Jaroslav 12. 12. 2026
+Duplikát, vydal Místní národní výbor v Loukově, okres Holešov, 30. 11. 1952 (matrikář Jan Pecháček (?) – čtení podpisu nejisté).
+Podle knihy narození ř.-k. farního úřadu v Loukově, sv. VII, roč. 1928, str. 36, pořadové č. 9:
+- Oldřich Weber, * 18. 7. 1928 Loukov, mužské pohlaví.
+- Otec: Alois Weber, * 9. září 1900, dělník na dráze v Loukově, syn Romana Webra, domkaře v Loukově, a jeho manželky Kristiny Jančíkovy.
+- Matka: Anděla, * 5. března 1905, dcera Josefa Jakubce, domkaře v Loukově, a jeho manželky Františky Mikulíčkovy.

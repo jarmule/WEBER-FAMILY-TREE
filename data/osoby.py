@@ -22,10 +22,14 @@ P = {
     1: dict(n="Jaroslav Pecháček", y="* 1980", st="fam", sex="M", f=[], note="Žijící – údaje jen základní."),
     2: dict(n="Jaroslav Pecháček", y="* 1951", st="fam", f=[], note="Žijící – údaje jen základní. (Místo narození v udaje_od_rodiny.md.)"),
     3: dict(n="Hana Weberová", y="* 1955", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Pecháčková. (Místo narození v udaje_od_rodiny.md.)"),
-    6: dict(n="Oldřich Weber", y="1928–2014", st="fam", f=["* 18. 7. 1928 Loukov", "† 8. 7. 2014"], note="Údaje od vnuka Jaroslava. Loukov = Loukov u Bystřice pod Hostýnem (dříve okres Holešov). Místo úmrtí – doplnit."),
+    6: dict(n="Oldřich Weber", y="1928–2014", st="fam", f=["* 18. 7. 1928 Loukov", "† 8. 7. 2014"], note="Narození podle rodného listu (duplikát MNV Loukov z 30. 11. 1952; matrika ř.-k. farnosti Loukov, sv. VII, 1928, str. 36, č. 9). Úmrtí od vnuka Jaroslava. Loukov = Loukov u Bystřice pod Hostýnem (dříve okres Holešov). Místo úmrtí – doplnit."),
     7: dict(n="Bedřiška Ručková", y="1931–1996", st="fam", f=["* 28. 4. 1931 Loukov", "† 8. 6. 1996"], note="Údaje od vnuka Jaroslava. Provdaná Weberová. Loukov = Loukov u Bystřice pod Hostýnem (dříve okres Holešov). Místo úmrtí – doplnit."),
-    12: dict(n="Alois Weber", y="1900–1982", st="fam", f=["* 9. 9. 1900 Loukov", "† 1982"], note="Údaje od pravnuka Jaroslava (\"všechno Loukov\"). Místo úmrtí – upřesnit."),
-    13: dict(n="Anděla (rodné příjmení neznámé)", y="1905–1976", st="fam", f=["* 1905 Loukov", "† 1976"], note="Údaje od pravnuka Jaroslava (\"všechno Loukov\"). Provdaná Weberová. Rodné příjmení a místo úmrtí – upřesnit."),
+    12: dict(n="Alois Weber", y="1900–1982", st="fam", f=["* 9. 9. 1900 Loukov", "dělník na dráze v Loukově (1928)", "† 1982"], note="Datum narození, povolání a rodiče podle rodného listu syna Oldřicha (1928). Místo narození a úmrtí od pravnuka Jaroslava (\"všechno Loukov\"). Místo úmrtí – upřesnit."),
+    13: dict(n="Anděla Jakubcová", y="1905–1976", st="fam", f=["* 5. 3. 1905 Loukov", "† 1976"], note="Datum narození a rodiče podle rodného listu syna Oldřicha (1928): dcera Josefa Jakubce, domkaře v Loukově. Provdaná Weberová. Rok úmrtí a místo od pravnuka Jaroslava. Místo úmrtí – upřesnit."),
+    24: dict(n="Roman Weber", y="", st="fam", f=["domkař v Loukově"], note="Podle rodného listu vnuka Oldřicha (1928): otec Aloise Webera, domkař v Loukově."),
+    25: dict(n="Kristina Jančíková", y="", st="fam", f=[], note="Podle rodného listu vnuka Oldřicha (1928): manželka Romana Webera, matka Aloise."),
+    26: dict(n="Josef Jakubec", y="", st="fam", f=["domkař v Loukově"], note="Podle rodného listu vnuka Oldřicha (1928): otec Anděly, domkař v Loukově."),
+    27: dict(n="Františka Mikulíčková", y="", st="fam", f=[], note="Podle rodného listu vnuka Oldřicha (1928): manželka Josefa Jakubce, matka Anděly."),
 }
 
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:

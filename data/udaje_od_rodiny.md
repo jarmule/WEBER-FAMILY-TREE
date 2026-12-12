@@ -31,3 +31,4 @@ Fotky 4 stran; uložena jen strana 1 (dokumenty/landsturm_pass_roman_weber_01.jp
 - Str. 7: domobrana podle místa pobytu v letech 1896–1900 a 1901–1905 (kolonky velitelství prázdné), Widmungskarte: není.
 - Str. 8 (česky): „Ohlásil při kontrolním shromáždění dne 24/10 1896“ – razítko Obecní úřad Loukov, okr. Bystřice p. Host., starosta Kadůrek (?); „Hlášeno při kontrolním shromáždění 25/10. 1897“ – Vaněk, starosta; „Ohlášeno při kontrolním shromáždění 24/10. 1898“ – Vaněk, starosta.
 (Strany 6–8 přišly jen do chatu, soubory se neuložily.)
+- Jaroslav (12. 12. 2026): Romanovo Vigo je podle něj obec blízko Moena – Vigo di Fassa.

@@ -21,3 +21,9 @@ Podle knihy narození ř.-k. farního úřadu v Loukově, sv. VII, roč. 1928, s
 - Oldřich Weber, * 18. 7. 1928 Loukov, mužské pohlaví.
 - Otec: Alois Weber, * 9. září 1900, dělník na dráze v Loukově, syn Romana Webra, domkaře v Loukově, a jeho manželky Kristiny Jančíkovy.
 - Matka: Anděla, * 5. března 1905, dcera Josefa Jakubce, domkaře v Loukově, a jeho manželky Františky Mikulíčkovy.
+
+## Vojenská knížka Romana Webera (Landsturm-Pass), poslal Jaroslav 12. 12. 2026
+Fotky 4 stran; uložena jen strana 1 (dokumenty/landsturm_pass_roman_weber_01.jpg) – strany 2–4 přišly jen do chatu, soubor se neuložil.
+- Str. 1: K. k. Landsturmbezirks-Commando Nr. VII (razítko nečitelné), Landsturm-Pass / Passo della leva in massa (deutsch-italienisch, für Tirol und Vorarlberg) für Dionigio Romano Weber (?psáno Vebber/Webber), ehemaligen Jäger des Tiroler Jäger-Regiments; Landsturm-Altersclasse (Geburtsjahr) 1863; Landsturmpflicht endet Ende 1905.
+- Str. 2 (Legitimation, německy) a str. 3 (Legittimazione, italsky): narozen 1863 ve Vigu, okres (Bezirk/distretto) Trient/Trento, země Tyrolsko; domovská obec (heimatberechtigt / pertinente) Vigo, okres Trento; náboženství katolické; stav „contadino“ (?) (rolník); sloužil jako myslivec (Jäger / cacciatore) u Tyrolského mysliveckého pluku (Cacciatori Tirolesi) – asi 1 rok a několik měsíců (čtení nejisté), pak u zemských střelců (Landesschützen / bersaglieri provinciali) pluku č. III – 2 nebo 9 let (čtení nejisté); jako „Genannter / Nominato“ po splnění služební povinnosti propuštěn podle § 52 branného zákona 31. 12. 1895.
+- Str. 4: „Dieser Jäger unterliegt bis zum 31. December 1905 der Landsturmpflicht.“ Datum 31. 12. 1895, razítko „K. K. Landsturm-Bezirks-Commando Nº VII zu Mezzolo[mbardo] (?)“, podpis nečitelný.

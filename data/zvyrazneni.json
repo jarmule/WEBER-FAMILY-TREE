@@ -154,5 +154,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "vigo_index_weber_vsichni": {
+  "boxes": [
+   [
+    0.01,
+    0.11,
+    0.99,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -1,3 +1,6 @@
 # Údaje od rodiny
 
 Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a kdy. Tyto údaje se v matrikách ověřují.
+
+## Jaroslav Pecháček (výchozí osoba), 12. 12. 2026
+- Sám o sobě: Jaroslav Pecháček, * 1980.

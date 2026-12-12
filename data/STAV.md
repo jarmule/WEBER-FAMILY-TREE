@@ -4,8 +4,8 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Pro koho
-- Výchozí osoba: (doplnit – jméno, rok a místo narození)
-- Kdo s Claudem pracuje a jak chce komunikovat: (doplnit)
+- Výchozí osoba: Jaroslav Pecháček, * 1980 (rodokmen pro něj a jeho rodinu)
+- Kdo s Claudem pracuje a jak chce komunikovat: Jaroslav sám, česky, stručně. Projekt se ukládá do soukromého repozitáře jarmule/WEBER-FAMILY-TREE na GitHubu (pracujeme v cloudu – po každém kroku uložit a odeslat).
 
 ## Kde co je
 | Soubor | Obsah |
@@ -34,4 +34,4 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 6. Po změně dat spustím `python3 -I tools/kontrola.py`.
 
 ## Rozpracováno (aktualizovat průběžně)
-- (zatím nic)
+- Fáze 1: rozhovor s rodinou – zjišťujeme rodiče a prarodiče.

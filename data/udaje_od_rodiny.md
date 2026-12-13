@@ -38,3 +38,4 @@ Fotky 4 stran; uložena jen strana 1 (dokumenty/landsturm_pass_roman_weber_01.jp
 - Dědeček z otcovy strany: Josef Pecháček, * 31. 12. 1909, † 11. 5. 1976.
 - Babička z otcovy strany: Anežka (Pecháčková), * 6. 10. 1921, † 13. 3. 1999; rodné příjmení zatím neuvedeno.
 - Josef i Anežka Pecháčkovi: „všechno Loukov“ (místo narození; zda i úmrtí – upřesnit).
+- Jaroslav (13. 12. 2026): na náhrobku dědečka Josefa a babičky Anežky Pecháčkových je i „Božena Pavelová 1885–1969“ – nejspíš prababička Božena (matka Josefa, * 1885), znovu provdaná Pavelová.

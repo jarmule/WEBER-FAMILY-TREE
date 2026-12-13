@@ -56,8 +56,10 @@ P = {
     99: dict(n="Domenica Bonadiman", y="", st="prob", r=["vigo_index_ursula_marinelli_1835"], f=[], note="Pravděpodobně: matka Voršily Lucie Marinelli (* 1835) podle rejstříku Nati in Trentino, který italské jméno Domenica (česky Dominika) doslova přeložil do angličtiny jako „Sunday“ (neděle). Platí, jen pokud Voršila z rejstříku je opravdu Romanova matka."),
     50: dict(n="František Jančík", y="", st="doc", r=["loukov_krest_alois_weber_1900", "loukov_snatek_roman_weber_kristina_jancikova_1891"], f=["domkař v Loukově"], note="Podle sňatku dcery Kristiny (1891) a křtu vnuka Aloise (1900)."),
     51: dict(n="Veronika Podmolová", y="", st="doc", r=["loukov_krest_alois_weber_1900", "loukov_snatek_roman_weber_kristina_jancikova_1891"], f=[], note="Podle sňatku dcery Kristiny (1891: „rodem Podmolovy ze Soběchleb“) a křtu vnuka Aloise (1900: „z rodu Jana Podmola, podsedníka ze Soběchleb“). Otec Jan Podmol, podsedník v Soběchlebech."),
-    14: dict(n="Bedřich Ručka", y="1905–1985", st="fam", f=["* 3. 2. 1905", "† 19. 11. 1985"], note="Podle náhrobku (Jaroslav, 13. 12. 2026). Otec babičky Bedřišky. Místo narození zatím neznámé – v rejstříku narozených Loukov 1896–1923 (kniha 8117) není, takže nejspíš odjinud."),
-    15: dict(n="Anna Petříková (?)", y="1905–1985", st="fam", f=["* 10. 4. 1905", "† 1. 7. 1985"], note="Podle náhrobku jako Anna Ručková (Jaroslav, 13. 12. 2026). Matka babičky Bedřišky; rodné příjmení Petříková je jen domněnka Jaroslava (13. 12. 2026) – neověřeno."),
+    14: dict(n="Bedřich Ručka", y="1905–1985", st="fam", f=["* 3. 2. 1905", "× 1930 Anna Machačíková", "† 19. 11. 1985"], note="Podle náhrobku (Jaroslav, 13. 12. 2026). Otec babičky Bedřišky. Místo narození zatím neznámé – v rejstříku narozených Loukov 1896–1923 (kniha 8117) není, takže nejspíš odjinud.", r=["loukov_krest_anna_machacikova_1905"]),
+    15: dict(n="Anna Machačíková", y="1905–1985", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* 10. 4. 1905 Loukov čp. 19", "× 1930 Bedřich Ručka", "† 1. 7. 1985"], note="Křest Loukov 1905 (kniha 8117, snímek 95, str. 85) – na okraji poznámka o sňatku s Bedřichem Ručkou 1930. Rodina tipovala Petříkovou; datum narození souhlasí s náhrobkem."),
+    30: dict(n="František Machačík", y="* 1865", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* 5. 1. 1865", "podsedník v Loukově (1905)"], note="Syn Josefa Machačíka, domkaře v Příkazích, a Anny roz. Tomečkové z Příkaz."),
+    31: dict(n="Marie Želová", y="* 1861 (?)", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* 7. 10. 1861 (?)"], note="Dcera Martina Žely, rolníka v Loukově, a Anny roz. Němcové ze Žákovic."),
     26: dict(n="Josef Jakubec", y="", st="fam", f=["domkař v Loukově"], note="Podle rodného listu vnuka Oldřicha (1928): otec Anděly, domkař v Loukově."),
     27: dict(n="Františka Mikulíčková", y="", st="fam", f=[], note="Podle rodného listu vnuka Oldřicha (1928): manželka Josefa Jakubce, matka Anděly."),
 }
@@ -72,6 +74,7 @@ LINES = {
     12: ("Weberové", "Rod z Viga v tyrolském údolí Val di Non; Roman Weber (* 1863 ve Vigu di Ton) přišel s železnicí na Moravu a nejpozději roku 1890 se usadil v Loukově u Bystřice pod Hostýnem."),
     13: ("Jakubcovi", "Domkaři v Loukově u Bystřice pod Hostýnem."),
     14: ("Ručkovi", "Rodina babičky Bedřišky Weberové, rozené Ručkové, z Loukova."),
+    15: ("Machačíkovi", "Podsedníci v Loukově, původem z Příkaz; rod prababičky Anny Ručkové."),
 }
 
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.

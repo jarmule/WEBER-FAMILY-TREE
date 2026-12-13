@@ -214,5 +214,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "loukov_krest_josef_pechacek_1875": {
+  "boxes": [
+   [
+    0.003,
+    0.2,
+    0.997,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

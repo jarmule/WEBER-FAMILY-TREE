@@ -26,5 +26,19 @@
   "lat": 49.496,
   "lon": 17.753,
   "osm": "souřadnice zadané ručně"
+ },
+ "Ostravice": {
+  "re": "Ostravic",
+  "dotaz": "Ostravice, Česko",
+  "lat": 49.535,
+  "lon": 18.393,
+  "osm": "souřadnice zadané ručně"
+ },
+ "Bzenec": {
+  "re": "Bzen",
+  "dotaz": "Bzenec, Česko",
+  "lat": 48.973,
+  "lon": 17.267,
+  "osm": "souřadnice zadané ručně"
  }
 }

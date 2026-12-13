@@ -45,3 +45,4 @@ Fotky 4 stran; uložena jen strana 1 (dokumenty/landsturm_pass_roman_weber_01.jp
 - Bedřich Ručka, * 3. 2. 1905, † 19. 11. 1985
 - dcera Bedřiška, * 28. 4. 1931, † 8. 6. 1996 (babička, provdaná Weberová)
 - Hřbitov neuveden (nejspíš Loukov). Fotka přišla jen do chatu, soubor se neuložil.
+- Rodné příjmení prababičky Anny Ručkové: Petříková (Jaroslav napsal „Petrikova“), 13. 12. 2026.

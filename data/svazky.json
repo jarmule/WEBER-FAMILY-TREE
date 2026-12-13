@@ -82,5 +82,19 @@
   "svazek": "Bystřice pod Hostýnem (obec Chvalčov), kniha 7463 – narození 1886–1908, s rejstříkem",
   "popis": "Chvalčov; 137 snímků",
   "url": "https://www.mza.cz/actapublica/"
+ },
+ "zao_ostravice_o_1922": {
+  "archiv": "Zemský archiv v Opavě – NAD 165 Sbírka matrik Severomoravského kraje I",
+  "portal": "Digitální badatelna ZA Opava (digi.archives.cz)",
+  "svazek": "Ostravice (ř.-k. farnost), oddaní 1922–1938, s rejstříkem (O, I-O), sign. M IX 21, inv. č. 11922",
+  "popis": "Ostravice",
+  "url": "https://digi.archives.cz/da/vysledekDetail/29e3f91ac933f2f4:-263afae0:1407641aa01:-7fbf"
+ },
+ "zao_ostravice_n_1924": {
+  "archiv": "Zemský archiv v Opavě – NAD 165 Sbírka matrik Severomoravského kraje I",
+  "portal": "Digitální badatelna ZA Opava (digi.archives.cz)",
+  "svazek": "Ostravice (ř.-k. farnost), narození 1924–1940, s rejstříkem, sign. M IX 19",
+  "popis": "Ostravice",
+  "url": "https://digi.archives.cz/da/vysledekDetail/29e3f91ac933f2f4:-263afae0:1407641aa01:-7fc1"
  }
 }

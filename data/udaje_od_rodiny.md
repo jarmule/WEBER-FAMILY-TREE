@@ -39,3 +39,9 @@ Fotky 4 stran; uložena jen strana 1 (dokumenty/landsturm_pass_roman_weber_01.jp
 - Babička z otcovy strany: Anežka (Pecháčková), * 6. 10. 1921, † 13. 3. 1999; rodné příjmení zatím neuvedeno.
 - Josef i Anežka Pecháčkovi: „všechno Loukov“ (místo narození; zda i úmrtí – upřesnit).
 - Jaroslav (13. 12. 2026): na náhrobku dědečka Josefa a babičky Anežky Pecháčkových je i „Božena Pavelová 1885–1969“ – nejspíš prababička Božena (matka Josefa, * 1885), znovu provdaná Pavelová.
+
+## Náhrobek Ručkových (fotka od Jaroslava, 13. 12. 2026)
+- Anna Ručková, * 10. 4. 1905, † 1. 7. 1985
+- Bedřich Ručka, * 3. 2. 1905, † 19. 11. 1985
+- dcera Bedřiška, * 28. 4. 1931, † 8. 6. 1996 (babička, provdaná Weberová)
+- Hřbitov neuveden (nejspíš Loukov). Fotka přišla jen do chatu, soubor se neuložil.

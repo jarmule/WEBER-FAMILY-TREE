@@ -19,5 +19,12 @@
   "lat": 49.433,
   "lon": 17.756,
   "osm": "souřadnice zadané ručně"
+ },
+ "Radotín": {
+  "re": "Radotín",
+  "dotaz": "Radotín, Česko",
+  "lat": 49.496,
+  "lon": 17.753,
+  "osm": "souřadnice zadané ručně"
  }
 }

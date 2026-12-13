@@ -10,3 +10,5 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - Archivy (MZA, ZA Opava) i OpenStreetMap jsou v cloudovém prostředí claude.ai zablokované síťovou politikou; fungovala cesta „uživatel posílá snímky obrazovky z Acta Publica, Claude čte“. Souřadnice míst pak jen ručně (`mista.py --souradnice`).
 
 - kontrola.py: falešné upozornění „doplněk za místem bez čárky“ u víceslovných zahraničních obcí s malou předložkou („Vigo di Ton“, „San … del …“) – „di“ chápe jako doplněk. Pomohlo by brát v úvahu názvy z mista.json nebo i italské/německé předložky (di, del, della, am, an der, bei).
+
+- MZA Acta Publica: adresa /actapublica/matrika/detail/<číslo> NEPOUŽÍVÁ inventární číslo knihy (8117), ale interní ID – odhad adresy podle čísla knihy otevřel úplně jinou knihu (narození 1864). Přímý odkaz si vždy nechat poslat od uživatele z otevřené knihy; v svazky.json ukládat jen ověřené adresy.

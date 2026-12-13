@@ -12,5 +12,12 @@
   "lat": 46.264,
   "lon": 11.088,
   "osm": "souřadnice zadané ručně"
+ },
+ "Libosváry": {
+  "re": "Libosvár",
+  "dotaz": "Libosváry, Česko",
+  "lat": 49.433,
+  "lon": 17.756,
+  "osm": "souřadnice zadané ručně"
  }
 }

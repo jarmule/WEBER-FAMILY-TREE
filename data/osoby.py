@@ -22,8 +22,14 @@ P = {
     1: dict(n="Jaroslav Pecháček", y="* 1980", st="fam", sex="M", f=[], note="Žijící – údaje jen základní."),
     2: dict(n="Jaroslav Pecháček", y="* 1951", st="fam", f=[], note="Žijící – údaje jen základní. (Místo narození v udaje_od_rodiny.md.)"),
     3: dict(n="Hana Weberová", y="* 1955", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Pecháčková. (Místo narození v udaje_od_rodiny.md.)"),
-    4: dict(n="Josef Pecháček", y="1909–1976", st="fam", f=["* 31. 12. 1909 Loukov", "† 11. 5. 1976"], note="Údaje od vnuka Jaroslava (13. 12. 2026): „všechno Loukov“ (Loukov u Bystřice pod Hostýnem). Místo úmrtí – upřesnit."),
-    5: dict(n="Anežka", y="1921–1999", st="fam", f=["* 6. 10. 1921 Loukov", "† 13. 3. 1999"], note="Údaje od vnuka Jaroslava (13. 12. 2026): „všechno Loukov“. Provdaná Pecháčková; rodné příjmení zatím neznámé. Místo úmrtí – upřesnit."),
+    4: dict(n="Josef Pecháček", y="1909–1976", st="doc", r=["loukov_krest_josef_pechacek_1909"], f=["* 30. 12. 1909 Loukov čp. 21", "dvojče sestry Anděly", "biřmován 10. 5. 1921 v Kroměříži", "× 24. (?) 9. 1943 Loukov, Anežka Bělíková", "† 11. 5. 1976"], note="Křest v matrice Loukov (MZA, kniha 8117, snímek 133): narozen 30. 12., pokřtěn 31. 12. 1909 – rodina uvádí narozeniny 31. 12. (asi podle dne křtu). Sňatek podle poznámky na okraji křtu (den 24 nebo 21 – nejisté čtení). Úmrtí od vnuka Jaroslava. Místo úmrtí – upřesnit."),
+    5: dict(n="Anežka Bělíková", y="1921–1999", st="fam", r=["loukov_krest_josef_pechacek_1909"], f=["* 6. 10. 1921 Loukov", "× 24. (?) 9. 1943 Loukov, Josef Pecháček", "† 13. 3. 1999"], note="Údaje od vnuka Jaroslava (13. 12. 2026): „všechno Loukov“. Rodné příjmení Bělíková podle poznámky o sňatku na okraji křtu manžela Josefa („s Anežkou Bělíkovou z Loukova“). Místo úmrtí – upřesnit."),
+    8: dict(n="Josef Pecháček", y="* 1875", st="doc", r=["loukov_krest_josef_pechacek_1909"], f=["* 18. 6. 1875", "rolník v Loukově čp. 21 (1909)", "× 12. 6. 1906, Božena Rolanová (?)"], note="Podle křtu syna Josefa (1909). Místo narození nejspíš Loukov – ověřit (narození 1875 v knize 8115)."),
+    9: dict(n="Božena Rolanová (?)", y="* 1885", st="doc", r=["loukov_krest_josef_pechacek_1909"], f=["* 14. ? 1885", "dcera pololáníka v Libosvárech", "× 12. 6. 1906, Josef Pecháček"], note="Podle křtu syna Josefa (1909): dcera Jana Rolana (?), pololáníka v Libosvárech. Příjmení čteno nejistě (Rolan / Bolan?), měsíc narození nečitelný. Ověřit v jejím křtu (Libosváry, 1885) nebo ve sňatku 1906."),
+    16: dict(n="Josef Pecháček", y="", st="doc", r=["loukov_krest_josef_pechacek_1909"], f=["pololáník v Loukově"], note="Podle křtu vnuka Josefa (1909)."),
+    17: dict(n="Anna Machačová", y="", st="doc", r=["loukov_krest_josef_pechacek_1909"], f=[], note="Podle křtu vnuka Josefa (1909): dcera Františka Machače, pololáníka v Loukově."),
+    18: dict(n="Jan Rolan (?)", y="", st="doc", r=["loukov_krest_josef_pechacek_1909"], f=["pololáník v Libosvárech"], note="Podle křtu vnuka Josefa (1909). Příjmení čteno nejistě."),
+    19: dict(n="Marianna Špačilová (?)", y="", st="doc", r=["loukov_krest_josef_pechacek_1909"], f=[], note="Podle křtu vnuka Josefa (1909): dcera Martina Špačila (?), pololáníka v Libosvárech. Příjmení čteno nejistě."),
     6: dict(n="Oldřich Weber", y="1928–2014", st="fam", f=["* 18. 7. 1928 Loukov", "† 8. 7. 2014"], note="Narození podle rodného listu (duplikát MNV Loukov z 30. 11. 1952; matrika ř.-k. farnosti Loukov, sv. VII, 1928, str. 36, č. 9). Úmrtí od vnuka Jaroslava. Loukov = Loukov u Bystřice pod Hostýnem (dříve okres Holešov). Místo úmrtí – doplnit."),
     7: dict(n="Bedřiška Ručková", y="1931–1996", st="fam", f=["* 28. 4. 1931 Loukov", "† 8. 6. 1996"], note="Údaje od vnuka Jaroslava. Provdaná Weberová. Loukov = Loukov u Bystřice pod Hostýnem (dříve okres Holešov). Místo úmrtí – doplnit."),
     12: dict(n="Alois Weber", y="1900–1982", st="doc", f=["* 9. 9. 1900 Loukov čp. 23", "× 25. ? 1926 Loukov, Anděla Jakubcová (poznámka na okraji křtu)", "dělník na dráze v Loukově (1928)", "† 1982"], r=["loukov_krest_alois_weber_1900"], note="Křest v matrice Loukov (MZA, kniha 8117, snímek 45): pokřtěn 11. 9. 1900. Povolání podle rodného listu syna Oldřicha (1928). Úmrtí od pravnuka Jaroslava. Měsíc sňatku na okraji nečitelný. Místo úmrtí – upřesnit."),
@@ -43,6 +49,8 @@ P = {
 # Rody = osm větví podle pradědečků a prababiček (čísla 8–15). Doplňte, jakmile je znáte:
 # 8: ("Novákové", "Jedna věta, kdo to byli a odkud – ukáže se na webu u rodu."),
 LINES = {
+    8: ("Pecháčkové", "Sedláci (pololáníci) v Loukově u Bystřice pod Hostýnem."),
+    9: ("Rolanovi (?)", "Pololáníci v Libosvárech u Loukova; příjmení zatím čteno nejistě."),
     12: ("Weberové", "Rod z Viga v tyrolském údolí Val di Non; Roman Weber (* 1863 ve Vigu di Ton) přišel s železnicí na Moravu a nejpozději roku 1890 se usadil v Loukově u Bystřice pod Hostýnem."),
     13: ("Jakubcovi", "Domkaři v Loukově u Bystřice pod Hostýnem."),
 }
@@ -50,6 +58,7 @@ LINES = {
 # Příbuzní mimo přímou linii (sourozenci, strýcové…): k = číslo předka, ke kterému patří.
 # dict(k=16, n="Josef Novák (1865–1920)", t="Bratr Jana. Kovář v …", r=["klic_zapisu"])
 SIDE = [
+    dict(k=4, n="Anděla Pecháčková (* 1909)", t="Dvojče dědečka Josefa, narozena s ním 30. 12. 1909 v Loukově čp. 21. Biřmována 10. 5. 1921 v Kroměříži, vdala se 11. 2. 1936 v Loukově za Aloise Bělíka (?).", r=["loukov_krest_josef_pechacek_1909"]),
     dict(k=12, n="Marie Weberová (* 1890)", t="Nejstarší sestra Aloise, narozena 24. 9. 1890 v Loukově čp. 25 (v domě dědečka Jančíka), rok před svatbou rodičů; sňatkem 10. 11. 1891 byla uzákoněna (legitimována) a otec Roman Weber dopsán do matriky.", r=["loukov_krest_marie_weber_1890"]),
     dict(k=12, n="Františka Weberová (* 1892)", t="Starší sestra Aloise, narozena na Boží hod vánoční 25. 12. 1892 v Loukově čp. 25. Vdala se 9. 8. (?) 1921 za Františka Pavelu (?).", r=["loukov_krest_frantiska_weber_1892"]),
     dict(k=12, n="Jindřich Weber (1895–1923)", t="Starší bratr Aloise, narozen 20. 1. 1895 v Loukově čp. 77. Oženil se 11. 11. 1914 (?) v Loukově s Hedvikou Pecháčkovou z Libosvár, zemřel 7. 5. 1923 ve 28 letech.", r=["loukov_krest_jindrich_weber_1895"]),

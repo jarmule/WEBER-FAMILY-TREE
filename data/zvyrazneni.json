@@ -190,5 +190,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "loukov_krest_josef_pechacek_1909": {
+  "boxes": [
+   [
+    0.0,
+    0.55,
+    1.0,
+    0.99
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

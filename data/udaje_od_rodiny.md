@@ -33,3 +33,6 @@ Fotky 4 stran; uložena jen strana 1 (dokumenty/landsturm_pass_roman_weber_01.jp
 (Strany 6–8 přišly jen do chatu, soubory se neuložily.)
 - Jaroslav (12. 12. 2026): Romanovo Vigo je podle něj obec blízko Moena – Vigo di Fassa.
   - Upřesnění: šlo jen o jeho odhad podle dnešní provincie Trento, ne o rodinné vyprávění.
+
+## Jaroslav Pecháček, 13. 12. 2026 – otcova strana
+- Dědeček z otcovy strany: Josef Pecháček, * 31. 12. 1909, † 11. 5. 1976.

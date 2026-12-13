@@ -274,5 +274,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "loukov_krest_antonin_pechacek_1813": {
+  "boxes": [
+   [
+    0.005,
+    0.02,
+    0.995,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

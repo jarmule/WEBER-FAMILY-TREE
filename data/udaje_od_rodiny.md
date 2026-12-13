@@ -37,3 +37,4 @@ Fotky 4 stran; uložena jen strana 1 (dokumenty/landsturm_pass_roman_weber_01.jp
 ## Jaroslav Pecháček, 13. 12. 2026 – otcova strana
 - Dědeček z otcovy strany: Josef Pecháček, * 31. 12. 1909, † 11. 5. 1976.
 - Babička z otcovy strany: Anežka (Pecháčková), * 6. 10. 1921, † 13. 3. 1999; rodné příjmení zatím neuvedeno.
+- Josef i Anežka Pecháčkovi: „všechno Loukov“ (místo narození; zda i úmrtí – upřesnit).

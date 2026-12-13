@@ -12,3 +12,6 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 - kontrola.py: falešné upozornění „doplněk za místem bez čárky“ u víceslovných zahraničních obcí s malou předložkou („Vigo di Ton“, „San … del …“) – „di“ chápe jako doplněk. Pomohlo by brát v úvahu názvy z mista.json nebo i italské/německé předložky (di, del, della, am, an der, bei).
 
 - MZA Acta Publica: adresa /actapublica/matrika/detail/<číslo> NEPOUŽÍVÁ inventární číslo knihy (8117), ale interní ID – odhad adresy podle čísla knihy otevřel úplně jinou knihu (narození 1864). Přímý odkaz si vždy nechat poslat od uživatele z otevřené knihy; v svazky.json ukládat jen ověřené adresy.
+
+## Chyba: místo v okrajové poznámce odhadnuto podle okolí (13. 12. 2026)
+Poznámku u křtu („far. úřad v Ostravici“) jsem z malého snímku přečetl jako „Chvalčov“, pak „Bystřice“ – podle obcí v okolí, ne podle písma – a poslal uživatele hledat do tří špatných knih. Při zvětšení (PIL, crop + resize ×4) bylo „Ostravici“ čitelné. Návrh do skillu: než pošleš uživatele hledat podle místa přečteného z obrázku, sám si úsek zvětši; když je místo nejisté, řekni to uživateli a nehádej podle okolních obcí.

@@ -286,5 +286,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "loukov_snatek_vincenc_pechacek_magdalena_1803": {
+  "boxes": [
+   [
+    0.02,
+    0.1,
+    0.98,
+    0.9
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

@@ -75,7 +75,7 @@ LINES = {
     11: ("Olivovi", "Rolníci v Loukově; matka Filomeny pocházela z Radotína."),
     12: ("Weberové", "Rod z Viga v tyrolském údolí Val di Non; Roman Weber (* 1863 ve Vigu di Ton) přišel s železnicí na Moravu a nejpozději roku 1890 se usadil v Loukově u Bystřice pod Hostýnem."),
     13: ("Jakubcovi", "Domkaři v Loukově u Bystřice pod Hostýnem."),
-    14: ("Ručkovi", "Rodina babičky Bedřišky Weberové, rozené Ručkové, z Loukova."),
+    14: ("Ručkovi", "Krejčí ze Bzence na Slovácku; Bedřich, holičský mistr, se usadil v Loukově."),
     15: ("Machačíkovi", "Podsedníci v Loukově, původem z Příkaz; rod prababičky Anny Ručkové."),
 }
 

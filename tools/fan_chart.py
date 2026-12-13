@@ -64,6 +64,16 @@ def years(y):
     return f"{approx}{ys[0]}–{second}"
 
 
+def misto(p):
+    """Místo narození z faktu „* datum Obec čp. N, doplněk“ (bez čísla domu a doplňku)."""
+    for f in p.get("f", []):
+        m = re.match(r"^\*\s*(?:asi\s*)?[\d.\s?()]*\d{4}\s+(.+)$", f)
+        if m:
+            t = re.split(r",|\bčp\.|\bčís\.|\(", m.group(1))[0].strip()
+            return t if re.match(r"^[A-ZÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ]", t) else ""
+    return ""
+
+
 def pt(r, a):
     t = math.radians(a)
     return CX + r * math.sin(t), CY - r * math.cos(t)
@@ -152,6 +162,8 @@ for k in slots:
         lines.append((name, {1: 40, 2: 34, 3: 30, 4: 27}[g], f'font-weight="600" {style}'))
         if yrs:
             lines.append((yrs, {1: 30, 2: 27, 3: 24, 4: 22}[g], f'{style}'))
+        if misto(p):
+            lines.append((misto(p), {1: 28, 2: 26, 3: 23, 4: 21}[g], 'font-style="italic" fill="#5A4632"'))
         gap = [s * 1.25 for _, s, _ in lines]
         total = sum(gap)
         bottom = 90 < (am % 360) < 270
@@ -179,6 +191,8 @@ for k in slots:
             defs.append(f'<path id="{pid}" d="{d}" fill="none"/>')
             texts.append(f'<text font-size="{s:.1f}" {a}><textPath href="#{pid}" startOffset="50%" text-anchor="middle">{html.escape(t)}</textPath></text>')
     else:        # radial text
+        if misto(p):
+            yrs = (yrs + " · " if yrs else "") + misto(p)
         rm = (r0 + r1) / 2
         depth = (r1 - r0) - 22
         arc = math.radians(a1 - a0) * rm

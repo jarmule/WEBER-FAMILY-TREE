@@ -15,3 +15,6 @@ zapracuje do skillu, aby je měli i ostatní. Děkujeme!
 
 ## Chyba: místo v okrajové poznámce odhadnuto podle okolí (13. 12. 2026)
 Poznámku u křtu („far. úřad v Ostravici“) jsem z malého snímku přečetl jako „Chvalčov“, pak „Bystřice“ – podle obcí v okolí, ne podle písma – a poslal uživatele hledat do tří špatných knih. Při zvětšení (PIL, crop + resize ×4) bylo „Ostravici“ čitelné. Návrh do skillu: než pošleš uživatele hledat podle místa přečteného z obrázku, sám si úsek zvětši; když je místo nejisté, řekni to uživateli a nehádej podle okolních obcí.
+
+## Nápad: místo narození ve vějíři (13. 12. 2026)
+Uživatel chtěl ve vějíři i místa narození. Do tools/fan_chart.py přidána funkce misto(p) – bere obec z faktu „* datum Obec čp. N, doplněk“ (bez čp. a doplňku); v prstencích 1–4 jako třetí řádek kurzívou, v dalších připojena k rokům („* 1813 · Loukov“). Stálo by za to dát do skillu jako volbu.

@@ -64,3 +64,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 ## Machačíkovi – plán (Jaroslav, 20. 12. 2026)
 - Cíl: uzavřít vějíř na úrovni Bělíků a Olivů. Předci 60–63 (Josef Machačík, Anna Tomečková, Martin Žela, Anna Němcová) zapsáni podle křtu Anny 1905.
 - NALEZENO: sňatek 15. 11. 1887 (8131, sn. 5); křest Marie 7. 10. 1861 (8115, sn. 27). křest Františka 8. 1. 1865 Příkazy čp. 35 (8121, sn. 92). Machačíkovi HOTOVO na úrovni Bělíků/Olivů (předci 120–127).
+
+## Web a bulletin – 20. 12. 2026
+- Web postavený lokálně (web/), NEZVEŘEJNĚN – Jaroslav zatím nechce zveřejňovat. Až bude chtít: rodinná otázka + odpověď, účet Netlify.
+- Bulletin „čtyři příběhy“ hotov: vystupy/buletin_ctyri_pribehy.pdf (7 stran A4), zdroj = Claude Doc https://claude.ai/artifact/JRTsAdV3HY5cUsCu9YSexd

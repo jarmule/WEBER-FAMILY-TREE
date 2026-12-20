@@ -60,3 +60,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 ## Marinelli – 20. 12. 2026
 - Sňatek František Marinelli (* 6. 5. 1807 Vigo, pravděp.) × Domenica Bonadiman (* 8. 8. 1814 Casez, pravděp.) 30. 1. 1835. Rodiče: František Marinelli st. × Voršila Ossana; Alexandr Bonadiman × Aloisie Menapace.
 - Rejstřík FamilySearch vyčerpán (sňatky a úmrtí nezaindexovány, křty před ~1790 chybí). Dál jen originály: centrum FamilySearch nebo Archivio Diocesano Tridentino.
+
+## Machačíkovi – plán (Jaroslav, 20. 12. 2026)
+- Cíl: uzavřít vějíř na úrovni Bělíků a Olivů. Předci 60–63 (Josef Machačík, Anna Tomečková, Martin Žela, Anna Němcová) zapsáni podle křtu Anny 1905.
+- DALŠÍ KROK: sňatek František Machačík × Marie Želová 15. 11. 188? – kniha 8130 (O Loukov 1855–1887), rejstřík M; jinak 8131. Pak křty Františka (* 8. 1. 1865, asi Příkazy – kniha 8121 oddíl Příkazy) a Marie (* 7. 10. 1861 Loukov – kniha 8115).

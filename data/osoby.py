@@ -77,6 +77,10 @@ P = {
     15: dict(n="Anna Machačíková", y="1905–1985", st="doc", r=["loukov_krest_anna_machacikova_1905", "ostravice_snatek_bedrich_rucka_anna_machacikova_1930"], f=["* 10. 4. 1905 Loukov čp. 19", "× 24. 2. 1930 Ostravice, Bedřich Ručka", "† 1. 7. 1985"], note="Křest Loukov 1905 (kniha 8117, snímek 95, str. 85) – na okraji poznámka o sňatku s Bedřichem Ručkou 1930. Rodina tipovala Petříkovou; datum narození souhlasí s náhrobkem."),
     30: dict(n="František Machačík", y="* 1865", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* 8. 1. 1865", "× 15. 11. 188?", "podsedník v Loukově (1905)"], note="Syn Josefa Machačíka, domkaře v Příkazích, a Anny roz. Tomečkové z Příkaz."),
     31: dict(n="Marie Želová", y="* 1861 (?)", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* 7. 10. 1861 (?)"], note="Dcera Martina Žely, rolníka v Loukově, a Anny roz. Němcové ze Žákovic."),
+    60: dict(n="Josef Machačík", y="* asi 1835", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* asi 1835 Příkazy?, odhad podle zápisů dětí", "domkař v Příkazích"], note="Podle křtu vnučky Anny (1905)."),
+    61: dict(n="Anna Tomečková", y="* asi 1840", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* asi 1840 Příkazy?, odhad podle zápisů dětí", "z Příkaz"], note="Podle křtu vnučky Anny (1905)."),
+    62: dict(n="Martin Žela", y="* asi 1830", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* asi 1830 Loukov?, odhad podle zápisů dětí", "rolník v Loukově"], note="Podle křtu vnučky Anny (1905)."),
+    63: dict(n="Anna Němcová", y="* asi 1835", st="doc", r=["loukov_krest_anna_machacikova_1905"], f=["* asi 1835 Žákovice?, odhad podle zápisů dětí", "ze Žákovic"], note="Podle křtu vnučky Anny (1905)."),
     26: dict(n="Josef Jakubec", y="", st="fam", f=["domkař v Loukově"], note="Podle rodného listu vnuka Oldřicha (1928): otec Anděly, domkař v Loukově."),
     27: dict(n="Františka Mikulíčková", y="", st="fam", f=[], note="Podle rodného listu vnuka Oldřicha (1928): manželka Josefa Jakubce, matka Anděly."),
 }

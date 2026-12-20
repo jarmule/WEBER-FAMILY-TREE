@@ -18,3 +18,5 @@ Poznámku u křtu („far. úřad v Ostravici“) jsem z malého snímku přeče
 
 ## Nápad: místo narození ve vějíři (13. 12. 2026)
 Uživatel chtěl ve vějíři i místa narození. Do tools/fan_chart.py přidána funkce misto(p) – bere obec z faktu „* datum Obec čp. N, doplněk“ (bez čp. a doplňku); v prstencích 1–4 jako třetí řádek kurzívou, v dalších připojena k rokům („* 1813 · Loukov“). Stálo by za to dát do skillu jako volbu.
+
+- 2026-12-20: fan_chart.py – uživatel chtěl ve vějíři celé datum narození, ne jen rok. Doplněno datum(p)/s_datem(): je-li ve faktech „* D. M. RRRR …“, vějíř ukáže „* D. M. RRRR“ (příp. „– RRRR“ úmrtí); odhady „asi“ zůstávají jen rokem s ≈. Pozor také: misto() nenajde obec, když za rokem následuje „(?)“ („* 18. 9. 1863 (?) Radotín“ → prázdné) – psát „(?)“ až za obec.

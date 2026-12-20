@@ -64,6 +64,26 @@ def years(y):
     return f"{approx}{ys[0]}–{second}"
 
 
+def datum(p):
+    """Přesné datum narození z faktu „* 14. 9. 1885 …“ (bez odhadů „asi“)."""
+    for f in p.get("f", []):
+        m = re.match(r"^\*\s*(\d{1,2}\.\s*\d{1,2}\.\s*\d{4})", f)
+        if m:
+            return re.sub(r"\s+", " ", m.group(1))
+    return ""
+
+
+def s_datem(p, yrs):
+    d = datum(p)
+    if not d or not yrs:
+        return yrs
+    if "–" in yrs and not yrs.startswith("†"):
+        return f"* {d} – " + yrs.split("–", 1)[1].strip()
+    if yrs.startswith("†") or yrs.startswith("žil"):
+        return f"* {d}, " + yrs
+    return f"* {d}"
+
+
 def misto(p):
     """Místo narození z faktu „* datum Obec čp. N, doplněk“ (bez čísla domu a doplňku)."""
     for f in p.get("f", []):
@@ -144,6 +164,8 @@ for k in slots:
     if not p:
         continue
     name, yrs, st = p["n"], years(p.get("y")), p.get("st")
+    if g > 0:
+        yrs = s_datem(p, yrs)
     if k in HREFS:
         shape = (f'<circle cx="{CX}" cy="{CY}" r="{r1}"/>' if g == 0 else f'<path d="{sector(r0, r1, a0, a1)}"/>')
         links.append(f'<a href="{HREFS[k]}"><title>{html.escape(name)} {html.escape(yrs)}</title>{shape}</a>')

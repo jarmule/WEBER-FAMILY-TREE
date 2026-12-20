@@ -14,10 +14,10 @@
   "osm": "souřadnice zadané ručně"
  },
  "Libosváry": {
-  "re": "Libosvár",
+  "re": "Libosv",
   "dotaz": "Libosváry, Česko",
-  "lat": 49.433,
-  "lon": 17.756,
+  "lat": 49.369,
+  "lon": 17.637,
   "osm": "souřadnice zadané ručně"
  },
  "Radotín": {
@@ -39,6 +39,13 @@
   "dotaz": "Bzenec, Česko",
   "lat": 48.973,
   "lon": 17.267,
+  "osm": "souřadnice zadané ručně"
+ },
+ "Vitonice": {
+  "re": "Vitonic|Vítonic",
+  "dotaz": "Vitonice, Česko",
+  "lat": 49.391,
+  "lon": 17.635,
   "osm": "souřadnice zadané ručně"
  }
 }

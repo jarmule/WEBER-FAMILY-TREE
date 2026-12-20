@@ -50,3 +50,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - ODLOŽENO NA POZDĚJI (Jaroslav, 13. 12. 2026): (1) křest Kristiny Jančíkové * 18. 7. 1867 Radotín – ZA Opava, digi.archives.cz, místo Radotín/Soběchleby, N 1860–1870 (fara Soběchleby); zjistit původ Františka Jančíka. (2) Ručkovi: křest Bedřicha Ručky * 3. 2. 1905 Bzenec (MZA Acta Publica, N Bzenec) → rodiče Antonín Ručka, krejčí, a Anežka Slavíková; jejich úmrtí před 1930 (Z Bzenec). Sňatek Ručka × Machačíková nalezen: Ostravice 24. 2. 1930 (ZA Opava, sign. M IX 21, list 36, snímek 45).
 - Pořadí podle Jaroslava (20. 12. 2026): (1) Ručkovi – křest Bedřicha, Bzenec 1905 (MZA); (2) Bělíkovi – František * 26. 10. 1882 a Filomena Olivová * 6. 5. 1886, kniha 8116 (rejstřík); (3) Marinelli – Voršila * 1835 Vigo di Ton, rodiče František Marinelli a Domenica Bonadiman (Nati in Trentino, FamilySearch).
 - Pauza 20. 12. 2026: Ručkovi – křest Bedřicha nalezen (Bzenec 5152, sn. 300). Volitelně později: sňatek Antonína Ručky a Anežky Slavíkové 13. 6. 1906 (O Bzenec 5161). DALŠÍ KROK: Bělíkovi – kniha 8116 (N Loukov 1880–1895, rejstřík): František Bělík * 26. 10. 1882 (Libosváry?), Filomena Olivová * 6. 5. 1886 Loukov. Pak Marinelli.
+
+
+## Bělíkovi – 20. 12. 2026
+- NALEZENO: křest Františka Bělíka * 26. 10. 1882 Libosváry čp. 2 (kniha 8121, oddíl Libosváry, sn. 35). Matka správně Petronila Vlasáková z Vitonic (ne Hasáková). Noví předci 40–43: František Bělík (zahradník Příkazy), Veronika Machů (?) z Hor. Újezda, Jan Vlasák (výměnkář Vitonice), Veronika Zamazalová.
+- DALŠÍ KROK: Filomena Olivová * 6. 5. 1886 Loukov – kniha 8116, rejstřík O. Pak Marinelli.

@@ -54,4 +54,5 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Bělíkovi – 20. 12. 2026
 - NALEZENO: křest Františka Bělíka * 26. 10. 1882 Libosváry čp. 2 (kniha 8121, oddíl Libosváry, sn. 35). Matka správně Petronila Vlasáková z Vitonic (ne Hasáková). Noví předci 40–43: František Bělík (zahradník Příkazy), Veronika Machů (?) z Hor. Újezda, Jan Vlasák (výměnkář Vitonice), Veronika Zamazalová.
-- DALŠÍ KROK: Filomena Olivová * 6. 5. 1886 Loukov – kniha 8116, rejstřík O. Pak Marinelli.
+- NALEZENO: křest Filomeny Olivové * 2. 5. 1886 Loukov čp. 43 (8116, sn. 36). Předci 44–47: František Oliva, Anna Mikulíková (?), Pavel Chytil (Radotín), Barbora Jarošová.
+- DALŠÍ KROK: Marinelli (Voršila * 1835 Vigo di Ton). Možné: sňatek Bělík × Olivová 27. 11. 1906 (O Loukov).

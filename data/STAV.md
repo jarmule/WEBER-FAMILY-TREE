@@ -63,4 +63,4 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Machačíkovi – plán (Jaroslav, 20. 12. 2026)
 - Cíl: uzavřít vějíř na úrovni Bělíků a Olivů. Předci 60–63 (Josef Machačík, Anna Tomečková, Martin Žela, Anna Němcová) zapsáni podle křtu Anny 1905.
-- DALŠÍ KROK: sňatek František Machačík × Marie Želová 15. 11. 188? – kniha 8130 (O Loukov 1855–1887), rejstřík M; jinak 8131. Pak křty Františka (* 8. 1. 1865, asi Příkazy – kniha 8121 oddíl Příkazy) a Marie (* 7. 10. 1861 Loukov – kniha 8115).
+- NALEZENO: sňatek 15. 11. 1887 (8131, sn. 5). DALŠÍ KROK: křty Františka (* 8. 1. 1865, asi Příkazy – kniha 8121 oddíl Příkazy) a Marie (* 7. 10. 1861 Loukov – kniha 8115).

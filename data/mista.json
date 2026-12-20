@@ -47,5 +47,12 @@
   "lat": 49.391,
   "lon": 17.635,
   "osm": "souřadnice zadané ručně"
+ },
+ "Casez": {
+  "re": "Casez|Calez",
+  "dotaz": "Casez, Česko",
+  "lat": 46.373,
+  "lon": 11.072,
+  "osm": "souřadnice zadané ručně"
  }
 }

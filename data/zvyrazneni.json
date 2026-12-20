@@ -346,5 +346,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "bzenec_krest_bedrich_rucka_1905": {
+  "boxes": [
+   [
+    0.01,
+    0.03,
+    0.99,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

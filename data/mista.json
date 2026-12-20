@@ -2,57 +2,113 @@
  "Loukov": {
   "re": "Loukov",
   "dotaz": "Loukov, Česko",
-  "lat": 49.4219,
-  "lon": 17.73,
-  "osm": "souřadnice zadané ručně"
+  "lat": 49.4217,
+  "lon": 17.721,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
  },
  "Vigo di Ton": {
   "re": "Vigo",
   "dotaz": "Vigo di Ton, Italia",
-  "lat": 46.264,
-  "lon": 11.088,
-  "osm": "souřadnice zadané ručně"
+  "lat": 46.2654,
+  "lon": 11.0868,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
  },
  "Libosváry": {
   "re": "Libosv",
   "dotaz": "Libosváry, Česko",
-  "lat": 49.369,
-  "lon": 17.637,
-  "osm": "souřadnice zadané ručně"
+  "lat": 49.4307,
+  "lon": 17.7133,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
  },
  "Radotín": {
   "re": "Radotín",
   "dotaz": "Radotín, Česko",
-  "lat": 49.496,
-  "lon": 17.753,
-  "osm": "souřadnice zadané ručně"
+  "lat": 49.4843,
+  "lon": 17.6259,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
  },
  "Ostravice": {
   "re": "Ostravic",
   "dotaz": "Ostravice, Česko",
-  "lat": 49.535,
-  "lon": 18.393,
-  "osm": "souřadnice zadané ručně"
+  "lat": 49.5381,
+  "lon": 18.3932,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
  },
  "Bzenec": {
   "re": "Bzen",
   "dotaz": "Bzenec, Česko",
-  "lat": 48.973,
-  "lon": 17.267,
-  "osm": "souřadnice zadané ručně"
+  "lat": 48.9736,
+  "lon": 17.2668,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
  },
  "Vitonice": {
   "re": "Vitonic|Vítonic",
   "dotaz": "Vitonice, Česko",
-  "lat": 49.391,
-  "lon": 17.635,
-  "osm": "souřadnice zadané ručně"
+  "lat": 49.4487,
+  "lon": 17.6903,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
  },
  "Casez": {
   "re": "Casez|Calez",
   "dotaz": "Casez, Česko",
-  "lat": 46.373,
-  "lon": 11.072,
-  "osm": "souřadnice zadané ručně"
+  "lat": 46.3758,
+  "lon": 11.0758,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
+ },
+ "Příkazy": {
+  "re": "Příkaz|Prikaz",
+  "dotaz": "Příkazy, Česko",
+  "lat": 49.4157,
+  "lon": 17.7523,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026 – Příkazy u Osíčka (farnost Loukov)"
+ },
+ "Mrlínek": {
+  "re": "Mrlín",
+  "dotaz": "Mrlínek, Česko",
+  "lat": 49.4283,
+  "lon": 17.6781,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
+ },
+ "Sovadina": {
+  "re": "Sovadin",
+  "dotaz": "Sovadina, Česko",
+  "lat": 49.4333,
+  "lon": 17.652,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
+ },
+ "Soběchleby": {
+  "re": "Soběchleb",
+  "dotaz": "Soběchleby, Česko",
+  "lat": 49.4781,
+  "lon": 17.6488,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
+ },
+ "Horní Újezd": {
+  "re": "Horní.Újezd|Horního Újezd|Hor. Újezd",
+  "dotaz": "Horní Újezd, Česko",
+  "lat": 49.4475,
+  "lon": 17.727,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
+ },
+ "Žákovice": {
+  "re": "Žákovic",
+  "dotaz": "Žákovice, Česko",
+  "lat": 49.4542,
+  "lon": 17.66,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
+ },
+ "Radkova Lhota": {
+  "re": "Radkov",
+  "dotaz": "Radkova Lhota, Česko",
+  "lat": 49.4418,
+  "lon": 17.6205,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
+ },
+ "Těmice": {
+  "re": "Těmic",
+  "dotaz": "Těmice, Česko",
+  "lat": 48.9988,
+  "lon": 17.2619,
+  "osm": "ověřeno v OpenStreetMap (Nominatim) 20. 12. 2026"
  }
 }

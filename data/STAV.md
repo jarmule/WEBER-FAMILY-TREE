@@ -71,3 +71,4 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - Web ZVEŘEJNĚN 20. 12. 2026 na https://rodokmen-pechacku-weberu.netlify.app (Netlify, tým jaroslav-pechacek). Prostředí WEBER-FAMILY-TREE (povoleno api.netlify.com, api.netlifysdk.com, edge.netlify.com, dl.deno.land). V cloudu nasazovat: NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt npx -y netlify-cli@latest deploy --prod --dir=dist (po npm run data -- --nasazeni && npm run build).
 - 20. 12. 2026: ochrana týmu Netlify vypnuta (se souhlasem), overit.mjs OK, přihlášení odpovědí ověřeno v prohlížeči.
 - 20. 12. 2026: přidán Příběh Pecháčků (data/pribeh_pechackove.md, /pribehy/pechackove/), nasazeno.
+- 20. 12. 2026: souřadnice všech 16 míst ověřeny v Nominatim (dřív ruční odhady – Libosváry, Vítonice, Radotín byly špatně); přidáno 8 obcí. Rodinná kronika = vystupy/rodinna_kronika.pdf (7 str. text + 5 str. rodokmen z tools/strom_tisk.py).

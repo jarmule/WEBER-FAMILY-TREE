@@ -24,3 +24,6 @@ Uživatel chtěl ve vějíři i místa narození. Do tools/fan_chart.py přidán
 - Netlify v cloudovém prostředí claude.ai: `npm run nasadit` padá (ENOTFOUND api.netlify.com) – @netlify/build nepoužívá proxy. Pomohlo NODE_USE_ENV_PROXY=1 + NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt a povolit hosty api.netlify.com, api.netlifysdk.com, edge.netlify.com, dl.deno.land. overit.mjs potřebuje i <web>.netlify.app.
 
 - Web podporuje jen jeden příběh (pribeh.md). Doplnil jsem obecně: data/pribeh_<slug>.md → /pribehy/<slug>/ (export_web.py → config.dalsiPribehy, stránka web/src/pages/pribehy/[slug].astro, menu v Base.astro, kontrola odkazů). Návrh: převzít do šablony.
+
+- Pozor: souřadnice zadané „ručně“ odhadem byly 3× špatně (Libosváry 7 km vedle). Ruční souřadnice jen z mapy, ne z paměti. V cloudu je potřeba povolit nominatim.openstreetmap.org.
+- Nový nástroj tools/strom_tisk.py: čitelný rodokmen k tisku (přehled + 1 strana A4 na šířku za každého prarodiče), Playwright → PDF. Kandidát do skillu.

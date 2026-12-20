@@ -46,3 +46,4 @@ Fotky 4 stran; uložena jen strana 1 (dokumenty/landsturm_pass_roman_weber_01.jp
 - dcera Bedřiška, * 28. 4. 1931, † 8. 6. 1996 (babička, provdaná Weberová)
 - Hřbitov neuveden (nejspíš Loukov). Fotka přišla jen do chatu, soubor se neuložil.
 - Rodné příjmení prababičky Anny Ručkové: možná Petříková – Jaroslavova domněnka, ne jistota (13. 12. 2026). Matrika ukázala: Anna Ludmila Machačíková, * 10. 4. 1905 Loukov čp. 19.
+- Od Jaroslava (20. 12. 2026): v domě Loukov čp. 21 se narodil i jeho otec Jaroslav (1951); dům je dodnes v majetku Pecháčků.

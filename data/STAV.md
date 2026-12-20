@@ -68,3 +68,4 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 ## Web a bulletin – 20. 12. 2026
 - Web postavený lokálně (web/), NEZVEŘEJNĚN – Jaroslav zatím nechce zveřejňovat. Až bude chtít: rodinná otázka + odpověď, účet Netlify.
 - Bulletin „čtyři příběhy“ hotov: vystupy/buletin_ctyri_pribehy.pdf (7 stran A4), zdroj = Claude Doc https://claude.ai/artifact/JRTsAdV3HY5cUsCu9YSexd
+- Web ZVEŘEJNĚN 20. 12. 2026 na https://rodokmen-pechacku-weberu.netlify.app (Netlify, tým jaroslav-pechacek). Prostředí WEBER-FAMILY-TREE (povoleno api.netlify.com, api.netlifysdk.com, edge.netlify.com, dl.deno.land). V cloudu nasazovat: NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt npx -y netlify-cli@latest deploy --prod --dir=dist (po npm run data -- --nasazeni && npm run build).

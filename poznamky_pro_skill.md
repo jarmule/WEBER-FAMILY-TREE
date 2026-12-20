@@ -20,3 +20,5 @@ Poznámku u křtu („far. úřad v Ostravici“) jsem z malého snímku přeče
 Uživatel chtěl ve vějíři i místa narození. Do tools/fan_chart.py přidána funkce misto(p) – bere obec z faktu „* datum Obec čp. N, doplněk“ (bez čp. a doplňku); v prstencích 1–4 jako třetí řádek kurzívou, v dalších připojena k rokům („* 1813 · Loukov“). Stálo by za to dát do skillu jako volbu.
 
 - 2026-12-20: fan_chart.py – uživatel chtěl ve vějíři celé datum narození, ne jen rok. Doplněno datum(p)/s_datem(): je-li ve faktech „* D. M. RRRR …“, vějíř ukáže „* D. M. RRRR“ (příp. „– RRRR“ úmrtí); odhady „asi“ zůstávají jen rokem s ≈. Pozor také: misto() nenajde obec, když za rokem následuje „(?)“ („* 18. 9. 1863 (?) Radotín“ → prázdné) – psát „(?)“ až za obec.
+
+- Netlify v cloudovém prostředí claude.ai: `npm run nasadit` padá (ENOTFOUND api.netlify.com) – @netlify/build nepoužívá proxy. Pomohlo NODE_USE_ENV_PROXY=1 + NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt a povolit hosty api.netlify.com, api.netlifysdk.com, edge.netlify.com, dl.deno.land. overit.mjs potřebuje i <web>.netlify.app.

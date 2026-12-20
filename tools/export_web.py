@@ -387,6 +387,15 @@ def main():
     has_story = os.path.exists(os.path.join(DATA, "pribeh.md"))
     public_cfg = {k: v for k, v in cfg.items() if k != "prihlaseni"}
     public_cfg["maPribeh"] = has_story
+    # další příběhy: data/pribeh_<slug>.md → /pribehy/<slug>/ (menu z frontmatter „menu:“)
+    extra_stories = []
+    for fn in sorted(os.listdir(DATA)):
+        m = re.match(r"^pribeh_([a-z0-9-]+)\.md$", fn)
+        if m:
+            head = open(os.path.join(DATA, fn), encoding="utf-8-sig").read().split("---")
+            meta = dict(re.findall(r"^(\w+):\s*(.+)$", head[1], re.M)) if len(head) > 2 else {}
+            extra_stories.append(dict(slug=m.group(1), menu=meta.get("menu", meta.get("title", m.group(1))), file=fn))
+    public_cfg["dalsiPribehy"] = [dict(slug=e["slug"], menu=e["menu"]) for e in extra_stories]
     site = dict(config=public_cfg, places=places, root=slugs[1], aliases={a: slugs[a] for a in SAME}, people=people,
                 families=families, records=records, lines=lines,
                 issues=[dict(title=i, text="") if isinstance(i, str) else dict(title=i[0], text=i[1]) for i in ISSUES
@@ -403,6 +412,12 @@ def main():
         write(os.path.join(gen_dir, dst), strip_comments(re.sub(r"^# .*\n", "", text, count=1)))
     story = os.path.join(DATA, "pribeh.md")
     write(os.path.join(gen_dir, "pribeh.md"), strip_comments(open(story, encoding="utf-8-sig").read()) if has_story else "---\ntitle: Příběh\nlead: ''\n---\n")
+
+    for f in os.listdir(gen_dir):
+        if f.startswith("pribeh_") and f.endswith(".md"):
+            os.remove(os.path.join(gen_dir, f))
+    for e in extra_stories:
+        write(os.path.join(gen_dir, e["file"]), strip_comments(open(os.path.join(DATA, e["file"]), encoding="utf-8-sig").read()))
 
     hrefs = os.path.join(gen_dir, "fan_hrefs.json")
     json.dump({k: f"/osoba/{s}/" for k, s in slugs.items()}, open(hrefs, "w", encoding="utf-8", newline="\n"))
@@ -437,7 +452,7 @@ def main():
 
     # odkazy v textech, které nikam nevedou (adresa osoby se změní třeba doplněním roku narození: jan-novak → jan-novak-1798)
     targets = dict(osoba=people, zdroj=recs, rod=lines, rodina=families)
-    texts = {f: open(os.path.join(gen_dir, f), encoding="utf-8").read() for f in ("pribeh.md", "zajimavosti.md")}
+    texts = {f: open(os.path.join(gen_dir, f), encoding="utf-8").read() for f in ["pribeh.md", "zajimavosti.md"] + [e["file"] for e in extra_stories]}
     texts["web.json"] = json.dumps(cfg, ensure_ascii=False)
     texts["osoby.py (hypotézy)"] = json.dumps(hypotheses, ensure_ascii=False)
     broken = [(f, m.group(0)) for f, t in texts.items()

@@ -1,0 +1,28 @@
+---
+// Další příběhy rodu: data/pribeh_<slug>.md (export je kopíruje do src/generated/)
+import Base from '../../layouts/Base.astro';
+import { config } from '../../lib/data.js';
+export function getStaticPaths() {
+  const files = import.meta.glob('../../generated/pribeh_*.md', { eager: true });
+  return Object.entries(files).map(([path, mod]) => ({
+    params: { slug: path.match(/pribeh_([a-z0-9-]+)\.md$/)[1] },
+    props: { mod },
+  }));
+}
+const { mod } = Astro.props;
+const { Content, frontmatter } = mod;
+const others = [
+  ...(config.maPribeh ? [['/pribehy/', config.pribeh?.menu || 'Příběh rodu']] : []),
+  ...(config.dalsiPribehy || []).map((e) => [`/pribehy/${e.slug}/`, e.menu]),
+].filter(([u]) => u !== Astro.url.pathname);
+---
+<Base title={frontmatter.title}>
+  <p class="crumbs">{others.map(([u, t]) => <><a href={u}>{t}</a> · </>)}<a href="/zajimavosti/">další zajímavosti</a></p>
+  <h1>{frontmatter.title}</h1>
+  {frontmatter.lead && <p class="lead">{frontmatter.lead}</p>}
+  <div class="prose"><Content /></div>
+  <div class="next-step">
+    <p><strong>Chcete víc?</strong> Další objevy z rodokmenu najdete v zajímavostech.</p>
+    <a class="btn" href="/zajimavosti/">Zajímavosti z rodokmenu →</a>
+  </div>
+</Base>

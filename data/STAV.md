@@ -56,3 +56,7 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - NALEZENO: křest Františka Bělíka * 26. 10. 1882 Libosváry čp. 2 (kniha 8121, oddíl Libosváry, sn. 35). Matka správně Petronila Vlasáková z Vitonic (ne Hasáková). Noví předci 40–43: František Bělík (zahradník Příkazy), Veronika Machů (?) z Hor. Újezda, Jan Vlasák (výměnkář Vitonice), Veronika Zamazalová.
 - NALEZENO: křest Filomeny Olivové * 2. 5. 1886 Loukov čp. 43 (8116, sn. 36). Předci 44–47: František Oliva, Anna Mikulíková (?), Pavel Chytil (Radotín), Barbora Jarošová.
 - DALŠÍ KROK: Marinelli (Voršila * 1835 Vigo di Ton). Možné: sňatek Bělík × Olivová 27. 11. 1906 (O Loukov).
+
+## Marinelli – 20. 12. 2026
+- Sňatek František Marinelli (* 6. 5. 1807 Vigo, pravděp.) × Domenica Bonadiman (* 8. 8. 1814 Casez, pravděp.) 30. 1. 1835. Rodiče: František Marinelli st. × Voršila Ossana; Alexandr Bonadiman × Aloisie Menapace.
+- Rejstřík FamilySearch vyčerpán (sňatky a úmrtí nezaindexovány, křty před ~1790 chybí). Dál jen originály: centrum FamilySearch nebo Archivio Diocesano Tridentino.

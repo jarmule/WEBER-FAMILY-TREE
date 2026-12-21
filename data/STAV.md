@@ -77,3 +77,4 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - Web graficky sladěn s rodinnou kronikou (EB Garamond, papírový podklad, hnědé linky; titulní list se znaky Loukova a obce Ton/Vigo, vodoznaky Morava a provincie Trento – obrázky web/public/erby/, z Wikimedia Commons).
 - Nová stránka /kronika/ (text web/src/kronika.md = Claude Doc „Rodinná kronika“) + PDF web/public/rodinna-kronika.pdf (titulní list + 7 stran).
 - Osoba 1 = sourozenci (fan_chart kreslí střed na tři řádky z faktů). Texty příběhů a popis webu přepsány na sourozence.
+- Od 21. 12. 2026 se nápady na web sbírají v data/napady_na_web.md a nasazují najednou (další nasazení plánováno na 24. 12. 2026). Nasazení: netlify-cli login --request (odkaz pro Jaroslava) → deploy --prod --dir=dist --site rodokmen-pechacku-weberu.

@@ -1,0 +1,25 @@
+---
+// Rodinná kronika – čtyři rody v jednom textu (zdroj: Claude Doc „Rodinná kronika Pecháčků a Weberů“).
+import Base from '../layouts/Base.astro';
+import KronikaCover from '../components/KronikaCover.astro';
+import { Content, frontmatter } from '../kronika.md';
+---
+<Base title="Rodinná kronika" description={frontmatter.lead}>
+  <KronikaCover lead={frontmatter.lead}>
+    <p class="kr-pdf"><a href="/rodinna-kronika.pdf">Stáhnout kroniku v PDF k tisku</a></p>
+  </KronikaCover>
+  <nav class="kr-toc" aria-label="Kapitoly kroniky">
+    <a href="#weberové-z-tyrolského-viga-do-loukova">Weberové</a>
+    <a href="#pecháčkové-osm-generací-v-loukově">Pecháčkové</a>
+    <a href="#bělíkovi-a-dvě-větve-jakubců">Bělíkovi</a>
+    <a href="#ručkovi-holič-ze-bzence">Ručkovi</a>
+  </nav>
+  <article class="prose kr-text">
+    <Content />
+  </article>
+  <div class="next-step">
+    <p><strong>Chcete víc?</strong> Delší příběhy s odkazy na jednotlivé předky a jejich matriční zápisy:</p>
+    <a class="btn" href="/pribehy/">Příběh Weberů →</a>
+    <a class="btn" href="/pribehy/pechackove/">Příběh Pecháčků →</a>
+  </div>
+</Base>

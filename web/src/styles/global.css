@@ -206,3 +206,71 @@ main.full { max-width: none; padding: 0; }
 .card-link::after { content: '→'; position: absolute; top: 0.7rem; right: 0.9rem; font-size: 1.15rem; color: var(--accent); opacity: 0.55; transition: opacity 0.15s, transform 0.15s; }
 .card-link:hover::after { opacity: 1; transform: translateX(3px); }
 .card-link h3 { padding-right: 1.4rem; }
+
+/* ===== Vzhled rodinné kroniky (Garamond, papír, hnědé linky, znaky) ===== */
+:root {
+  --bg: #fbf8f1; --paper: #fffdf8; --ink: #2b2118; --muted: #6b5a48; --line: #e3d9c8;
+  --accent: #7a5c3a; --accent-soft: #f3ead9; --rule: #7a5c3a;
+  --serif: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --sans: 'EB Garamond', Georgia, 'Times New Roman', serif;
+}
+body { font-size: 18px; line-height: 1.6; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--ink); }
+h2 { border-bottom: 1px solid var(--rule); }
+a:hover { color: #4f3a22; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.site-header { background: var(--bg); border-top: 0; border-bottom: 3px double var(--rule); box-shadow: none; }
+.site-header .brand { color: var(--ink); font-size: 1.4rem; font-weight: 500; }
+.site-header nav a { color: var(--ink); font-size: 1.05rem; }
+.site-header nav a:hover, .site-header nav a[aria-current='page'] { color: var(--accent); border-bottom-color: var(--rule); }
+.nav-group-2 { border-left-color: var(--line); }
+.menu-btn { color: var(--ink); border-color: var(--rule); }
+@media (max-width: 760px) {
+  .site-header nav a { border-bottom-color: var(--line); }
+  .nav-group-2, .nav-group-3 { border-top-color: var(--line); }
+}
+.site-footer { border-top: 3px double var(--rule); font-style: italic; }
+.kr-foot { display: block; font-style: normal; color: var(--rule); margin-top: 0.4rem; }
+
+.btn { background: var(--accent); color: #fbf8f1; font-weight: 500; border-radius: 2px; letter-spacing: 0.02em; }
+.btn:hover { background: #5a4329; color: #fff; }
+.card, .rec, .teaser, .docs figure, .fan-wrap { border-radius: 3px; border-color: var(--line); }
+.teaser { border: 1px solid var(--rule); outline: 1px solid var(--rule); outline-offset: -6px; }
+.next-step { border-left-color: var(--rule); border-radius: 2px; }
+.note { border-left-color: var(--rule); background: var(--accent-soft); }
+th { background: transparent; color: var(--ink); border-bottom: 1.5px solid var(--rule); }
+table { background: transparent; font-size: 1rem; }
+.stats strong { font-weight: 500; color: var(--accent); }
+.kind { background: var(--accent-soft); color: var(--accent); }
+
+/* titulní list kroniky */
+.kr-cover { position: relative; overflow: hidden; display: grid; place-items: center; padding: clamp(16px, 4vw, 48px) 0 clamp(24px, 4vw, 40px); margin: 0 0 1.5rem; }
+.kr-frame { position: relative; z-index: 1; width: min(760px, 100%); border: 1.5px solid var(--rule); outline: 1px solid var(--rule); outline-offset: -9px;
+  padding: clamp(32px, 6vw, 72px) clamp(18px, 5vw, 56px); text-align: center; background: color-mix(in srgb, var(--bg) 60%, transparent); }
+.kr-kicker { font-size: 0.85rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--rule); }
+.kr-title { font: 500 clamp(2.4rem, 7vw, 4rem)/1.05 var(--serif); margin: 0.9rem 0 0; color: var(--ink); }
+.kr-title i { font-weight: 400; color: var(--rule); }
+.kr-arms { display: flex; justify-content: center; gap: clamp(20px, 8vw, 90px); flex-wrap: wrap; margin: clamp(26px, 5vw, 48px) 0 18px; }
+.kr-arms > div { width: min(200px, 40vw); }
+.kr-arms img { height: clamp(140px, 24vw, 220px); width: auto; object-fit: contain; display: block; margin: 0 auto; }
+.kr-arms b { display: block; font-weight: 500; font-size: 1.15rem; margin-top: 0.7rem; }
+.kr-arms small { font-style: italic; color: var(--muted); font-size: 0.9rem; }
+.kr-orn { display: flex; align-items: center; gap: 14px; justify-content: center; color: var(--rule); margin: 6px auto 14px; width: min(260px, 70%); }
+.kr-orn::before, .kr-orn::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+.kr-rody { font-style: italic; color: var(--muted); margin: 0; }
+.kr-lead { max-width: 34em; margin: 1.4rem auto 0.6rem; font-size: 1.1rem; }
+.kr-pdf { margin: 1rem 0 0; }
+.kr-wm { position: absolute; z-index: 0; pointer-events: none; filter: grayscale(1) sepia(0.35); opacity: 0.075; }
+.kr-wm-mo { width: min(520px, 62vw); left: -6%; top: 12%; }
+.kr-wm-tr { width: min(460px, 56vw); right: -6%; top: 8%; }
+.kr-toc { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1.8rem; padding: 0.6rem 0; margin: 0 auto 1.5rem;
+  border-block: 1px solid var(--line); max-width: 46rem; }
+.kr-toc a { text-decoration: none; color: var(--ink); font-size: 1.1rem; }
+.kr-toc a:hover { color: var(--accent); }
+.kr-text { margin: 0 auto; }
+.kr-text h2 { text-align: center; border: 0; font-size: clamp(1.8rem, 4vw, 2.4rem); margin-top: 3rem; }
+.kr-text h2::after { content: "❦"; display: block; font-size: 1rem; color: var(--rule); margin-top: 0.6rem; }
+.kr-text h3 { font-weight: 600; font-size: 1.3rem; margin-top: 2rem; }
+.kr-text table { margin: 1rem 0 1.4rem; display: block; overflow-x: auto; }
+.prose { font-size: 1.08rem; }

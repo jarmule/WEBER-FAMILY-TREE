@@ -107,7 +107,7 @@ def gen(k):
 def relation(k):
     g, male = gen(k), (k % 2 == 0)
     if g == 0:
-        return "výchozí osoba rodokmenu"
+        return "sourozenci, od nichž rodokmen vychází"
     if g == 1:
         return "otec" if male else "matka"
     base = "dědeček" if male else "babička"

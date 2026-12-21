@@ -171,6 +171,14 @@ for k in slots:
         links.append(f'<a href="{HREFS[k]}"><title>{html.escape(name)} {html.escape(yrs)}</title>{shape}</a>')
     unknown = st == "unk"
     style = 'font-style="italic" fill="#8A8278"' if unknown else ('font-style="italic" fill="#2B2620"' if st in ("prob", "mh") else 'fill="#1F1A15"')
+    if g == 0 and "," in name:   # střed = sourozenci: každý na vlastní řádek („Hana * 1978“ z faktů)
+        rows = p.get("f") or [x.strip() for x in re.split(r",| a ", name) if x.strip()]
+        for i, row in enumerate(rows):
+            nm, _, yr = row.partition(" * ")
+            y = CY + (i - (len(rows) - 1) / 2) * 56 + 12
+            texts.append(f'<text x="{CX}" y="{y:.0f}" text-anchor="middle" font-size="40" font-weight="700" fill="#FFF8EE">{html.escape(nm)}'
+                         + (f'<tspan font-size="30" font-weight="400" fill="#F1E3CF"> {html.escape(yr)}</tspan>' if yr else '') + '</text>')
+        continue
     if g == 0:
         texts.append(f'<text x="{CX}" y="{CY - 8}" text-anchor="middle" font-size="44" font-weight="700" fill="#FFF8EE">{html.escape(name)}</text>')
         texts.append(f'<text x="{CX}" y="{CY + 46}" text-anchor="middle" font-size="34" fill="#F1E3CF">{html.escape(yrs)}</text>')
@@ -279,7 +287,7 @@ legend.append(f'<rect x="{lx}" y="{sy - 34}" width="44" height="44" rx="6" fill=
               f'<text x="{lx + 584}" y="{sy}" font-size="36" font-style="italic" fill="#3B2E22">pravděpodobné</text>'
               f'<rect x="{lx + 1000}" y="{sy - 34}" width="44" height="44" rx="6" fill="{EMPTY}"/>'
               f'<text x="{lx + 1064}" y="{sy}" font-size="36" fill="#3B2E22">zatím neznámé</text>'
-              f'<text x="{lx + 1500}" y="{sy}" font-size="36" fill="#5E5245">uprostřed {html.escape(P[1]["n"].split()[0])}, každý prstenec = o generaci starší; vlevo otcova, vpravo matčina strana</text>')
+              f'<text x="{lx + 1500}" y="{sy}" font-size="36" fill="#5E5245">uprostřed sourozenci Hana, Jaroslav a Jakub, každý prstenec = o generaci starší; vlevo otcova, vpravo matčina strana</text>')
 footer = (f'<text x="{W / 2}" y="{H - 50}" text-anchor="middle" font-size="36" fill="#7A6B5B">'
           f'{html.escape(WEBCFG.get("zapati", ""))}</text>')
 

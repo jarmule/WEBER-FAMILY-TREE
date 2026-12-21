@@ -3,6 +3,8 @@ import Base from '../layouts/Base.astro';
 import { stats, lines, href, config, linesTitle } from '../lib/data.js';
 import fan from '../generated/fan.svg?raw';
 import FamilyMap from '../components/FamilyMap.astro';
+import KronikaCover from '../components/KronikaCover.astro';
+import { frontmatter as kronika } from '../kronika.md';
 import site from '../data/site.json';
 import { frontmatter as pribeh } from '../generated/pribeh.md';
 const lineList = Object.values(lines).sort((a, b) => a.k - b.k);
@@ -10,7 +12,8 @@ const uvod = config.uvod ?? {};
 const cards = config.zajimavosti_na_uvodu ?? [];
 ---
 <Base title="" wide>
-  <h1>{config.nazev || 'Rodokmen'}</h1>
+  <h1 class="sr-only">{config.nazev || 'Rodokmen'}</h1>
+  <KronikaCover lead={kronika.lead} link="/kronika/" linkLabel="Číst rodinnou kroniku →" />
 
   {!!(uvod.nadpis || uvod.odstavce?.length) && (
     <section class="teaser">

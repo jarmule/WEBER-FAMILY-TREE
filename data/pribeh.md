@@ -27,7 +27,7 @@ Roman se v loukovském úřadě pravidelně hlásil jako domobranec, v letech 18
 [Alois Weber](/osoba/alois-weber-1900/) se narodil 9. září 1900 v Loukově čp. 23. Železnice zůstala v rodině: Alois byl „dělník na dráze“. V roce 1926 si vzal loukovskou rodačku [Andělu Jakubcovou](/osoba/andela-jakubcova-1905/) (1905–1976), dceru domkaře Josefa Jakubce. Jejich rodiny se znaly už dlouho, protože kmotry Romanových dětí byli Mikulíčkovi a Andělina maminka byla rozená Mikulíčková. Alois zemřel v roce 1982.
 
 ## Oldřich a dnešní Weberové
-[Oldřich Weber](/osoba/oldrich-weber-1928/) se narodil 18. července 1928 v Loukově. Oženil se s [Bedřiškou Ručkovou](/osoba/bedriska-ruckova-1931/) (1931–1996), rovněž z Loukova. Zemřel v roce 2014. Jejich dcera **Hana** (* 1955) je maminkou **Jaroslava** (* 1980), pro kterého tento rodokmen vznikl.
+[Oldřich Weber](/osoba/oldrich-weber-1928/) se narodil 18. července 1928 v Loukově. Oženil se s [Bedřiškou Ručkovou](/osoba/bedriska-ruckova-1931/) (1931–1996), rovněž z Loukova. Zemřel v roce 2014. Jejich dcera **Hana** (* 1955) je maminkou sourozenců **Hany** (* 1978), **Jaroslava** (* 1980) a **Jakuba** (* 1987).
 
 ## Co ještě nevíme
 Který z Mikulášů Weberů ve Vigu byl Romanův otec? Nejlépe se hodí Mikuláš Jindřich, narozený 1827. Napovídá tomu i to, že Roman pojmenoval syna Jindřich, italsky Enrico. Rozhodne až zápis o sňatku Mikuláše a Voršily v matrikách diecéze Trento.

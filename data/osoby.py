@@ -19,7 +19,7 @@
 # Neznámý otec nemanželského dítěte: dict(n="otec neuveden", st="unk", f=[], note="…")
 
 P = {
-    1: dict(n="Jaroslav Pecháček", y="* 1980", st="fam", sex="M", f=[], note="Žijící – údaje jen základní."),
+    1: dict(n="Hana, Jaroslav a Jakub Pecháčkovi", y="", st="fam", sex="M", f=["Hana * 1978", "Jaroslav * 1980", "Jakub * 1987"], note="Sourozenci, děti Jaroslava Pecháčka (* 1951) a Hany Weberové (* 1955). Žijící – údaje jen základní."),
     2: dict(n="Jaroslav Pecháček", y="* 1951", st="fam", f=[], note="Žijící – údaje jen základní. (Místo narození v udaje_od_rodiny.md.)"),
     3: dict(n="Hana Weberová", y="* 1955", st="fam", f=[], note="Žijící – údaje jen základní. Provdaná Pecháčková. (Místo narození v udaje_od_rodiny.md.)"),
     4: dict(n="Josef Pecháček", y="1909–1976", st="doc", r=["loukov_krest_josef_pechacek_1909"], f=["* 30. 12. 1909 Loukov čp. 21", "dvojče sestry Anděly", "biřmován 10. 5. 1921 v Kroměříži", "× 21. 9. 1943 Loukov, Anežka Bělíková", "† 11. 5. 1976"], note="Křest v matrice Loukov (MZA, kniha 8117, snímek 133): narozen 30. 12., pokřtěn 31. 12. 1909 – rodina uvádí narozeniny 31. 12. (asi podle dne křtu). Sňatek podle poznámky na okraji křtu (datum 21. 9. 1943 potvrzuje i křest Anežky). Úmrtí od vnuka Jaroslava. Místo úmrtí – upřesnit."),

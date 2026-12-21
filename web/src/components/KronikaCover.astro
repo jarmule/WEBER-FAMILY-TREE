@@ -1,0 +1,21 @@
+---
+// Titulní list ve stylu rodinné kroniky: znaky Loukova a Viga di Ton, vodoznaky Moravy a Trenta.
+const { title = 'Pecháčků a Weberů', lead = '', link = '', linkLabel = '' } = Astro.props;
+---
+<header class="kr-cover">
+  <img class="kr-wm kr-wm-mo" src="/erby/morava.png" alt="" />
+  <img class="kr-wm kr-wm-tr" src="/erby/trentino.png" alt="" />
+  <div class="kr-frame">
+    <div class="kr-kicker">Rodinná kronika</div>
+    <p class="kr-title">Pecháčků <i>a</i> Weberů</p>
+    <div class="kr-arms">
+      <div><img src="/erby/loukov.png" alt="Znak obce Loukov" /><b>Loukov</b><small>pod Hostýnem, Morava</small></div>
+      <div><img src="/erby/ton.png" alt="Znak obce Ton, k níž patří Vigo" /><b>Vigo di Ton</b><small>Val di Non, Trentino</small></div>
+    </div>
+    <div class="kr-orn">❦</div>
+    <p class="kr-rody">Pecháčkové · Weberové · Bělíkovi · Ručkovi</p>
+    {lead && <p class="kr-lead">{lead}</p>}
+    {link && <a class="btn" href={link}>{linkLabel}</a>}
+    <slot />
+  </div>
+</header>

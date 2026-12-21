@@ -52,7 +52,7 @@ Jeho syn [Josef](/osoba/josef-pechacek-1875/) se narodil 18. června 1875 ve ste
 Otec Josef se jejich dětství nedožil – zemřel před únorem 1911. Vdova Božena se 7. února 1911 znovu vdala, za Josefa Pavelu z Loukova. Proto je na jejím náhrobku „Božena Pavelová 1885–1969“.
 
 ## Dědeček Josef a čp. 21 dodnes
-[Josef Pecháček](/osoba/josef-pechacek-1909/), narozený na čp. 21, se 21. září 1943 oženil s [Anežkou Bělíkovou](/osoba/anezka-belikova-1921/) z Loukova čp. 52. Také jejich syn Jaroslav se roku 1951 narodil v domě čp. 21 – už čtvrtá generace Pecháčků, která tu přišla na svět. Vnuk Jaroslav (1980) je osmá doložená generace Pecháčků z Loukova.
+[Josef Pecháček](/osoba/josef-pechacek-1909/), narozený na čp. 21, se 21. září 1943 oženil s [Anežkou Bělíkovou](/osoba/anezka-belikova-1921/) z Loukova čp. 52. Také jejich syn Jaroslav se roku 1951 narodil v domě čp. 21 – už čtvrtá generace Pecháčků, která tu přišla na svět. Vnoučata Hana (1978), Jaroslav (1980) a Jakub (1987) jsou osmá doložená generace Pecháčků z Loukova.
 
 Dům **čp. 21 patří Pecháčkům dodnes** – od roku 1837, tedy bezmála 190 let. Přečkal konec roboty, obě světové války i kolektivizaci po roce 1948, kdy sedláci v celé zemi museli odevzdat pole do družstev.
 

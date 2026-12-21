@@ -5,7 +5,7 @@ const siteName = config.nazev || 'Rodokmen';
 const { title, description = config.popis || siteName, wide = false, wider = false, full = false } = Astro.props;
 const path = Astro.url.pathname;
 const groups = [
-  [['/', 'Úvod'], ...(config.maPribeh ? [['/pribehy/', config.pribeh?.menu || 'Příběh rodu']] : []), ...(config.dalsiPribehy || []).map((e) => [`/pribehy/${e.slug}/`, e.menu]), ['/zajimavosti/', 'Zajímavosti']],
+  [['/', 'Úvod'], ['/kronika/', 'Kronika'], ...(config.maPribeh ? [['/pribehy/', config.pribeh?.menu || 'Příběh rodu']] : []), ...(config.dalsiPribehy || []).map((e) => [`/pribehy/${e.slug}/`, e.menu]), ['/zajimavosti/', 'Zajímavosti']],
   [['/rody/', 'Rody'], ['/mapa/', 'Mapa'], ['/vejir/', 'Vějíř'], ['/predci/', 'Předci'], ['/zapisy/', 'Zápisy'], ['/hledame/', 'Co hledáme']],
   [['/hledat/', 'Hledat']],
 ];
@@ -18,8 +18,10 @@ const current = (url) => ((url === '/' || url === '/pribehy/' ? path === url : p
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
     <meta name="description" content={description} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" />
     <title>{title ? `${title} · ${siteName}` : siteName}</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%235B4A3A'/><path d='M16 8v16M9 14l7-6 7 6' stroke='%23FBF8F2' stroke-width='2.5' fill='none'/></svg>" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%237a5c3a'/><path d='M16 8v16M9 14l7-6 7 6' stroke='%23FBF8F2' stroke-width='2.5' fill='none'/></svg>" />
   </head>
   <body>
     <header class="site-header">
@@ -44,7 +46,7 @@ const current = (url) => ((url === '/' || url === '/pribehy/' ? path === url : p
       <slot />
     </main>
     {!full && <footer class="site-footer">
-      {config.zapati || 'Dohledáno v digitalizovaných matrikách'} · rodinný web, neveřejný
+      {config.zapati || 'Dohledáno v digitalizovaných matrikách'} · rodinný web, neveřejný<span class="kr-foot">❦</span>
     </footer>}
   </body>
 </html>

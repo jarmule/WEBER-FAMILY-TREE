@@ -4,7 +4,7 @@ Tento soubor je vstupní bod. Po každém restartu (nová konverzace, zkrácený
 pak konec `research_log.md` a sekci „Rozpracováno“.
 
 ## Pro koho
-- Výchozí osoba: Jaroslav Pecháček, * 1980 (rodokmen pro něj a jeho rodinu)
+- Výchozí osoba (č. 1): sourozenci Hana (* 1978), Jaroslav (* 1980) a Jakub (* 1987) Pecháčkovi – od 21. 12. 2026 na přání Jaroslava (rodokmen jako dárek rodičům, bez přímé vazby na jednu osobu)
 - Kdo s Claudem pracuje a jak chce komunikovat: Jaroslav sám, česky, stručně. Projekt se ukládá do soukromého repozitáře jarmule/WEBER-FAMILY-TREE na GitHubu (pracujeme v cloudu – po každém kroku uložit a odeslat).
 
 ## Kde co je
@@ -72,3 +72,8 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
 - 20. 12. 2026: ochrana týmu Netlify vypnuta (se souhlasem), overit.mjs OK, přihlášení odpovědí ověřeno v prohlížeči.
 - 20. 12. 2026: přidán Příběh Pecháčků (data/pribeh_pechackove.md, /pribehy/pechackove/), nasazeno.
 - 20. 12. 2026: souřadnice všech 16 míst ověřeny v Nominatim (dřív ruční odhady – Libosváry, Vítonice, Radotín byly špatně); přidáno 8 obcí. Rodinná kronika = vystupy/rodinna_kronika.pdf (7 str. text + 5 str. rodokmen z tools/strom_tisk.py).
+
+## Kronika na webu – 21. 12. 2026
+- Web graficky sladěn s rodinnou kronikou (EB Garamond, papírový podklad, hnědé linky; titulní list se znaky Loukova a obce Ton/Vigo, vodoznaky Morava a provincie Trento – obrázky web/public/erby/, z Wikimedia Commons).
+- Nová stránka /kronika/ (text web/src/kronika.md = Claude Doc „Rodinná kronika“) + PDF web/public/rodinna-kronika.pdf (titulní list + 7 stran).
+- Osoba 1 = sourozenci (fan_chart kreslí střed na tři řádky z faktů). Texty příběhů a popis webu přepsány na sourozence.

@@ -6,7 +6,7 @@ ale na Netlify nasadí až všechno najednou (šetří kredity – každé nasaz
 **Plánované nasazení: 24. 12. 2026**
 
 ## Čeká na zpracování
-- (zatím nic)
+- Odkazy na Vigo di Ton: Google Maps a Wikipedie (pod znakem na titulním listu; ověřit, která Wikipedie má článek – Vigo je část obce Ton).
 
 ## Připraveno (hotovo v repozitáři, čeká na nasazení)
 - Odkaz „Stáhnout kroniku v PDF k tisku“ i na úvodní stránce (na stránce Kronika už je nasazený od 21. 12.).

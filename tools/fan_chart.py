@@ -74,14 +74,15 @@ def datum(p):
 
 
 def s_datem(p, yrs):
-    d = datum(p)
-    if not d or not yrs:
+    """Jen roky: „1885–1950“ → „* 1885 † 1950“ (přání rodiny – stačí rok)."""
+    if not yrs or yrs.startswith(("*", "†", "žil")):
         return yrs
-    if "–" in yrs and not yrs.startswith("†"):
-        return f"* {d} – " + yrs.split("–", 1)[1].strip()
-    if yrs.startswith("†") or yrs.startswith("žil"):
-        return f"* {d}, " + yrs
-    return f"* {d}"
+    head, dash, tail = yrs.partition("–")
+    if not dash:
+        return "* " + head
+    if tail in ("", "?"):
+        return "* " + head
+    return f"* {head} † {tail}"
 
 
 def misto(p):

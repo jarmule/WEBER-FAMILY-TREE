@@ -13,7 +13,9 @@ const cards = config.zajimavosti_na_uvodu ?? [];
 ---
 <Base title="" wide>
   <h1 class="sr-only">{config.nazev || 'Rodokmen'}</h1>
-  <KronikaCover lead={kronika.lead} link="/kronika/" linkLabel="Číst rodinnou kroniku →" />
+  <KronikaCover lead={kronika.lead} link="/kronika/" linkLabel="Číst rodinnou kroniku →">
+    <p class="kr-pdf"><a href="/rodinna-kronika.pdf">Stáhnout kroniku v PDF k tisku</a></p>
+  </KronikaCover>
 
   {!!(uvod.nadpis || uvod.odstavce?.length) && (
     <section class="teaser">

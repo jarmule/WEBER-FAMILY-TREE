@@ -9,4 +9,4 @@ ale na Netlify nasadí až všechno najednou (šetří kredity – každé nasaz
 - (zatím nic)
 
 ## Připraveno (hotovo v repozitáři, čeká na nasazení)
-- (zatím nic)
+- Odkaz „Stáhnout kroniku v PDF k tisku“ i na úvodní stránce (na stránce Kronika už je nasazený od 21. 12.).

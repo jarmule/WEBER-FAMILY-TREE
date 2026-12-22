@@ -11,3 +11,4 @@ ale na Netlify nasadí až všechno najednou (šetří kredity – každé nasaz
 ## Připraveno (hotovo v repozitáři, čeká na nasazení)
 - Odkaz „Stáhnout kroniku v PDF k tisku“ i na úvodní stránce (na stránce Kronika už je nasazený od 21. 12.).
 - Vějíř: u každého předka rok narození a úmrtí ve tvaru „* 1921 † 1999“ (jen roky, přání 21. 12.); kde úmrtí neznáme, je jen „* rok“.
+- PDF kroniky: na titulní straně malý QR kód s odkazem na web (vpravo dole).
